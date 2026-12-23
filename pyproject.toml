@@ -1,7 +1,7 @@
 [project]
 name = "sparse-vision-learner-challenge"
 version = "0.1.0"
-description = "Easysort ML assignment: few-shot conveyor belt metal & plastic detection"
+description = "Few-shot conveyor belt metal and plastic detection challenge"
 requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.26",

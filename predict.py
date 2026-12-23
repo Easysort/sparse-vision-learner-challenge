@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""Inference entrypoint for the Easysort ML assignment.
+"""Run metal/plastic detection on a conveyor belt video.
 
-Replace `detect_frame` (or load your own model/tracker) while keeping this CLI
-interface intact so we can run your submission on the hidden 2-minute test video:
-
+Replace `detect_frame` (or load your own model/tracker) and keep this CLI working:
     python predict.py --video data/val.mp4 --output predictions_val.json
 """
 from __future__ import annotations
