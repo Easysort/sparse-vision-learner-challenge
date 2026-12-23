@@ -1,0 +1,3729 @@
+{
+  "classes": [
+    "metal",
+    "plastic"
+  ],
+  "counts": {
+    "metal": 100,
+    "plastic": 100
+  },
+  "note": "100 distinct metal items and 100 distinct plastic items cropped from sharp, separate conveyor belt runs (disjoint from unlabeled and val videos). Each crop includes ~40% surrounding context; bbox_in_crop and polygon_in_crop locate the labeled item inside the crop.",
+  "examples": [
+    {
+      "id": "metal_001",
+      "class": "metal",
+      "file": "metal/metal_001.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        37.0,
+        44.0,
+        54.0,
+        41.0
+      ],
+      "area_px": 1752.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_002",
+      "class": "metal",
+      "file": "metal/metal_002.jpg",
+      "width": 143,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        53.0,
+        79.0,
+        22.0
+      ],
+      "area_px": 1119.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_003",
+      "class": "metal",
+      "file": "metal/metal_003.jpg",
+      "width": 128,
+      "height": 216,
+      "bbox_in_crop": [
+        47.0,
+        48.0,
+        33.0,
+        120.0
+      ],
+      "area_px": 1706.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_004",
+      "class": "metal",
+      "file": "metal/metal_004.jpg",
+      "width": 162,
+      "height": 128,
+      "bbox_in_crop": [
+        36.0,
+        47.0,
+        90.0,
+        33.0
+      ],
+      "area_px": 1679.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_005",
+      "class": "metal",
+      "file": "metal/metal_005.jpg",
+      "width": 131,
+      "height": 432,
+      "bbox_in_crop": [
+        32.0,
+        60.0,
+        67.0,
+        240.0
+      ],
+      "area_px": 2844.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_006",
+      "class": "metal",
+      "file": "metal/metal_006.jpg",
+      "width": 128,
+      "height": 139,
+      "bbox_in_crop": [
+        34.0,
+        32.0,
+        60.0,
+        75.0
+      ],
+      "area_px": 2028.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_007",
+      "class": "metal",
+      "file": "metal/metal_007.jpg",
+      "width": 131,
+      "height": 170,
+      "bbox_in_crop": [
+        32.0,
+        38.0,
+        67.0,
+        94.0
+      ],
+      "area_px": 1419.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_008",
+      "class": "metal",
+      "file": "metal/metal_008.jpg",
+      "width": 184,
+      "height": 229,
+      "bbox_in_crop": [
+        41.0,
+        51.0,
+        102.0,
+        127.0
+      ],
+      "area_px": 1909.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_009",
+      "class": "metal",
+      "file": "metal/metal_009.jpg",
+      "width": 128,
+      "height": 136,
+      "bbox_in_crop": [
+        35.0,
+        32.0,
+        58.0,
+        72.0
+      ],
+      "area_px": 3421.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_010",
+      "class": "metal",
+      "file": "metal/metal_010.jpg",
+      "width": 208,
+      "height": 128,
+      "bbox_in_crop": [
+        46.0,
+        34.0,
+        116.0,
+        61.0
+      ],
+      "area_px": 1708.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_011",
+      "class": "metal",
+      "file": "metal/metal_011.jpg",
+      "width": 131,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        67.0,
+        63.0
+      ],
+      "area_px": 931.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_012",
+      "class": "metal",
+      "file": "metal/metal_012.jpg",
+      "width": 142,
+      "height": 148,
+      "bbox_in_crop": [
+        32.0,
+        33.0,
+        78.0,
+        82.0
+      ],
+      "area_px": 1701.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_013",
+      "class": "metal",
+      "file": "metal/metal_013.jpg",
+      "width": 154,
+      "height": 128,
+      "bbox_in_crop": [
+        34.0,
+        44.0,
+        86.0,
+        41.0
+      ],
+      "area_px": 1485.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_014",
+      "class": "metal",
+      "file": "metal/metal_014.jpg",
+      "width": 135,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        37.0,
+        71.0,
+        55.0
+      ],
+      "area_px": 1576.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_015",
+      "class": "metal",
+      "file": "metal/metal_015.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        35.0,
+        33.0,
+        59.0,
+        62.0
+      ],
+      "area_px": 984.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_016",
+      "class": "metal",
+      "file": "metal/metal_016.jpg",
+      "width": 221,
+      "height": 128,
+      "bbox_in_crop": [
+        49.0,
+        39.0,
+        123.0,
+        52.0
+      ],
+      "area_px": 2910.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_017",
+      "class": "metal",
+      "file": "metal/metal_017.jpg",
+      "width": 128,
+      "height": 184,
+      "bbox_in_crop": [
+        37.0,
+        41.0,
+        55.0,
+        102.0
+      ],
+      "area_px": 1149.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_018",
+      "class": "metal",
+      "file": "metal/metal_018.jpg",
+      "width": 139,
+      "height": 163,
+      "bbox_in_crop": [
+        32.0,
+        36.0,
+        75.0,
+        91.0
+      ],
+      "area_px": 2107.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_019",
+      "class": "metal",
+      "file": "metal/metal_019.jpg",
+      "width": 352,
+      "height": 128,
+      "bbox_in_crop": [
+        78.0,
+        46.0,
+        196.0,
+        36.0
+      ],
+      "area_px": 4598.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_020",
+      "class": "metal",
+      "file": "metal/metal_020.jpg",
+      "width": 180,
+      "height": 172,
+      "bbox_in_crop": [
+        40.0,
+        38.0,
+        100.0,
+        96.0
+      ],
+      "area_px": 5713.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_021",
+      "class": "metal",
+      "file": "metal/metal_021.jpg",
+      "width": 162,
+      "height": 136,
+      "bbox_in_crop": [
+        36.0,
+        32.0,
+        90.0,
+        72.0
+      ],
+      "area_px": 3073.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_022",
+      "class": "metal",
+      "file": "metal/metal_022.jpg",
+      "width": 153,
+      "height": 128,
+      "bbox_in_crop": [
+        34.0,
+        54.0,
+        85.0,
+        20.0
+      ],
+      "area_px": 974.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_023",
+      "class": "metal",
+      "file": "metal/metal_023.jpg",
+      "width": 145,
+      "height": 225,
+      "bbox_in_crop": [
+        32.0,
+        50.0,
+        81.0,
+        125.0
+      ],
+      "area_px": 4330.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_024",
+      "class": "metal",
+      "file": "metal/metal_024.jpg",
+      "width": 136,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        38.0,
+        72.0,
+        52.0
+      ],
+      "area_px": 2333.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_025",
+      "class": "metal",
+      "file": "metal/metal_025.jpg",
+      "width": 128,
+      "height": 229,
+      "bbox_in_crop": [
+        51.0,
+        51.0,
+        25.0,
+        127.0
+      ],
+      "area_px": 1237.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_026",
+      "class": "metal",
+      "file": "metal/metal_026.jpg",
+      "width": 242,
+      "height": 128,
+      "bbox_in_crop": [
+        54.0,
+        51.0,
+        134.0,
+        27.0
+      ],
+      "area_px": 2579.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_027",
+      "class": "metal",
+      "file": "metal/metal_027.jpg",
+      "width": 176,
+      "height": 136,
+      "bbox_in_crop": [
+        39.0,
+        32.0,
+        98.0,
+        72.0
+      ],
+      "area_px": 939.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_028",
+      "class": "metal",
+      "file": "metal/metal_028.jpg",
+      "width": 154,
+      "height": 128,
+      "bbox_in_crop": [
+        34.0,
+        43.0,
+        86.0,
+        42.0
+      ],
+      "area_px": 1780.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_029",
+      "class": "metal",
+      "file": "metal/metal_029.jpg",
+      "width": 206,
+      "height": 128,
+      "bbox_in_crop": [
+        46.0,
+        50.0,
+        114.0,
+        28.0
+      ],
+      "area_px": 1087.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_030",
+      "class": "metal",
+      "file": "metal/metal_030.jpg",
+      "width": 134,
+      "height": 134,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        70.0,
+        70.0
+      ],
+      "area_px": 3266.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_031",
+      "class": "metal",
+      "file": "metal/metal_031.jpg",
+      "width": 128,
+      "height": 298,
+      "bbox_in_crop": [
+        33.0,
+        66.0,
+        62.0,
+        166.0
+      ],
+      "area_px": 2422.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_032",
+      "class": "metal",
+      "file": "metal/metal_032.jpg",
+      "width": 211,
+      "height": 128,
+      "bbox_in_crop": [
+        47.0,
+        44.0,
+        117.0,
+        40.0
+      ],
+      "area_px": 2716.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_033",
+      "class": "metal",
+      "file": "metal/metal_033.jpg",
+      "width": 455,
+      "height": 234,
+      "bbox_in_crop": [
+        101.0,
+        52.0,
+        253.0,
+        130.0
+      ],
+      "area_px": 5134.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_034",
+      "class": "metal",
+      "file": "metal/metal_034.jpg",
+      "width": 128,
+      "height": 212,
+      "bbox_in_crop": [
+        49.0,
+        47.0,
+        29.0,
+        118.0
+      ],
+      "area_px": 2533.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_035",
+      "class": "metal",
+      "file": "metal/metal_035.jpg",
+      "width": 129,
+      "height": 215,
+      "bbox_in_crop": [
+        32.0,
+        48.0,
+        65.0,
+        119.0
+      ],
+      "area_px": 1480.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_036",
+      "class": "metal",
+      "file": "metal/metal_036.jpg",
+      "width": 320,
+      "height": 149,
+      "bbox_in_crop": [
+        71.0,
+        33.0,
+        178.0,
+        83.0
+      ],
+      "area_px": 2473.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_037",
+      "class": "metal",
+      "file": "metal/metal_037.jpg",
+      "width": 190,
+      "height": 128,
+      "bbox_in_crop": [
+        42.0,
+        42.0,
+        106.0,
+        43.0
+      ],
+      "area_px": 2352.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_038",
+      "class": "metal",
+      "file": "metal/metal_038.jpg",
+      "width": 128,
+      "height": 154,
+      "bbox_in_crop": [
+        42.0,
+        34.0,
+        44.0,
+        86.0
+      ],
+      "area_px": 2338.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_039",
+      "class": "metal",
+      "file": "metal/metal_039.jpg",
+      "width": 224,
+      "height": 128,
+      "bbox_in_crop": [
+        50.0,
+        44.0,
+        124.0,
+        39.0
+      ],
+      "area_px": 2389.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_040",
+      "class": "metal",
+      "file": "metal/metal_040.jpg",
+      "width": 135,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        53.0,
+        71.0,
+        23.0
+      ],
+      "area_px": 1215.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_041",
+      "class": "metal",
+      "file": "metal/metal_041.jpg",
+      "width": 128,
+      "height": 311,
+      "bbox_in_crop": [
+        50.0,
+        69.0,
+        28.0,
+        173.0
+      ],
+      "area_px": 1935.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_042",
+      "class": "metal",
+      "file": "metal/metal_042.jpg",
+      "width": 152,
+      "height": 128,
+      "bbox_in_crop": [
+        34.0,
+        33.0,
+        84.0,
+        61.0
+      ],
+      "area_px": 1030.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_043",
+      "class": "metal",
+      "file": "metal/metal_043.jpg",
+      "width": 163,
+      "height": 128,
+      "bbox_in_crop": [
+        36.0,
+        34.0,
+        91.0,
+        60.0
+      ],
+      "area_px": 3360.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_044",
+      "class": "metal",
+      "file": "metal/metal_044.jpg",
+      "width": 142,
+      "height": 215,
+      "bbox_in_crop": [
+        32.0,
+        48.0,
+        78.0,
+        119.0
+      ],
+      "area_px": 1499.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_045",
+      "class": "metal",
+      "file": "metal/metal_045.jpg",
+      "width": 132,
+      "height": 184,
+      "bbox_in_crop": [
+        32.0,
+        41.0,
+        68.0,
+        102.0
+      ],
+      "area_px": 1288.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_046",
+      "class": "metal",
+      "file": "metal/metal_046.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        47.0,
+        35.0,
+        34.0,
+        58.0
+      ],
+      "area_px": 1000.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_047",
+      "class": "metal",
+      "file": "metal/metal_047.jpg",
+      "width": 128,
+      "height": 230,
+      "bbox_in_crop": [
+        35.0,
+        51.0,
+        58.0,
+        128.0
+      ],
+      "area_px": 3631.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_048",
+      "class": "metal",
+      "file": "metal/metal_048.jpg",
+      "width": 128,
+      "height": 131,
+      "bbox_in_crop": [
+        45.0,
+        32.0,
+        37.0,
+        67.0
+      ],
+      "area_px": 1285.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_049",
+      "class": "metal",
+      "file": "metal/metal_049.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        50.0,
+        34.0,
+        28.0,
+        60.0
+      ],
+      "area_px": 962.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_050",
+      "class": "metal",
+      "file": "metal/metal_050.jpg",
+      "width": 163,
+      "height": 128,
+      "bbox_in_crop": [
+        36.0,
+        47.0,
+        91.0,
+        33.0
+      ],
+      "area_px": 1805.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_051",
+      "class": "metal",
+      "file": "metal/metal_051.jpg",
+      "width": 128,
+      "height": 207,
+      "bbox_in_crop": [
+        51.0,
+        46.0,
+        25.0,
+        115.0
+      ],
+      "area_px": 1933.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_052",
+      "class": "metal",
+      "file": "metal/metal_052.jpg",
+      "width": 128,
+      "height": 252,
+      "bbox_in_crop": [
+        43.0,
+        56.0,
+        43.0,
+        140.0
+      ],
+      "area_px": 1587.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_053",
+      "class": "metal",
+      "file": "metal/metal_053.jpg",
+      "width": 128,
+      "height": 193,
+      "bbox_in_crop": [
+        35.0,
+        43.0,
+        58.0,
+        107.0
+      ],
+      "area_px": 2731.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_054",
+      "class": "metal",
+      "file": "metal/metal_054.jpg",
+      "width": 221,
+      "height": 216,
+      "bbox_in_crop": [
+        49.0,
+        48.0,
+        123.0,
+        120.0
+      ],
+      "area_px": 2227.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_055",
+      "class": "metal",
+      "file": "metal/metal_055.jpg",
+      "width": 211,
+      "height": 185,
+      "bbox_in_crop": [
+        47.0,
+        41.0,
+        117.0,
+        103.0
+      ],
+      "area_px": 5886.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_056",
+      "class": "metal",
+      "file": "metal/metal_056.jpg",
+      "width": 163,
+      "height": 352,
+      "bbox_in_crop": [
+        36.0,
+        78.0,
+        91.0,
+        196.0
+      ],
+      "area_px": 11621.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_057",
+      "class": "metal",
+      "file": "metal/metal_057.jpg",
+      "width": 256,
+      "height": 128,
+      "bbox_in_crop": [
+        57.0,
+        44.0,
+        142.0,
+        40.0
+      ],
+      "area_px": 2099.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_058",
+      "class": "metal",
+      "file": "metal/metal_058.jpg",
+      "width": 128,
+      "height": 166,
+      "bbox_in_crop": [
+        35.0,
+        37.0,
+        58.0,
+        92.0
+      ],
+      "area_px": 4181.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_059",
+      "class": "metal",
+      "file": "metal/metal_059.jpg",
+      "width": 128,
+      "height": 248,
+      "bbox_in_crop": [
+        37.0,
+        86.0,
+        53.0,
+        138.0
+      ],
+      "area_px": 2812.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_060",
+      "class": "metal",
+      "file": "metal/metal_060.jpg",
+      "width": 283,
+      "height": 239,
+      "bbox_in_crop": [
+        63.0,
+        53.0,
+        157.0,
+        133.0
+      ],
+      "area_px": 4077.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_061",
+      "class": "metal",
+      "file": "metal/metal_061.jpg",
+      "width": 136,
+      "height": 171,
+      "bbox_in_crop": [
+        32.0,
+        38.0,
+        72.0,
+        95.0
+      ],
+      "area_px": 1047.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_062",
+      "class": "metal",
+      "file": "metal/metal_062.jpg",
+      "width": 128,
+      "height": 143,
+      "bbox_in_crop": [
+        39.0,
+        32.0,
+        49.0,
+        79.0
+      ],
+      "area_px": 3011.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_063",
+      "class": "metal",
+      "file": "metal/metal_063.jpg",
+      "width": 128,
+      "height": 252,
+      "bbox_in_crop": [
+        48.0,
+        56.0,
+        31.0,
+        140.0
+      ],
+      "area_px": 1540.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_064",
+      "class": "metal",
+      "file": "metal/metal_064.jpg",
+      "width": 158,
+      "height": 208,
+      "bbox_in_crop": [
+        35.0,
+        46.0,
+        88.0,
+        116.0
+      ],
+      "area_px": 3671.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_065",
+      "class": "metal",
+      "file": "metal/metal_065.jpg",
+      "width": 132,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        46.0,
+        68.0,
+        37.0
+      ],
+      "area_px": 1107.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_066",
+      "class": "metal",
+      "file": "metal/metal_066.jpg",
+      "width": 128,
+      "height": 153,
+      "bbox_in_crop": [
+        42.0,
+        34.0,
+        44.0,
+        85.0
+      ],
+      "area_px": 905.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_067",
+      "class": "metal",
+      "file": "metal/metal_067.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        52.0,
+        33.0,
+        23.0,
+        62.0
+      ],
+      "area_px": 978.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_068",
+      "class": "metal",
+      "file": "metal/metal_068.jpg",
+      "width": 128,
+      "height": 176,
+      "bbox_in_crop": [
+        34.0,
+        39.0,
+        60.0,
+        98.0
+      ],
+      "area_px": 2159.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_069",
+      "class": "metal",
+      "file": "metal/metal_069.jpg",
+      "width": 143,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        53.0,
+        79.0,
+        23.0
+      ],
+      "area_px": 1249.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_070",
+      "class": "metal",
+      "file": "metal/metal_070.jpg",
+      "width": 172,
+      "height": 128,
+      "bbox_in_crop": [
+        38.0,
+        50.0,
+        96.0,
+        29.0
+      ],
+      "area_px": 1394.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_071",
+      "class": "metal",
+      "file": "metal/metal_071.jpg",
+      "width": 128,
+      "height": 221,
+      "bbox_in_crop": [
+        51.0,
+        49.0,
+        26.0,
+        123.0
+      ],
+      "area_px": 1841.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_072",
+      "class": "metal",
+      "file": "metal/metal_072.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        48.0,
+        36.0,
+        32.0,
+        57.0
+      ],
+      "area_px": 1072.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_073",
+      "class": "metal",
+      "file": "metal/metal_073.jpg",
+      "width": 184,
+      "height": 129,
+      "bbox_in_crop": [
+        41.0,
+        32.0,
+        102.0,
+        65.0
+      ],
+      "area_px": 1271.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_074",
+      "class": "metal",
+      "file": "metal/metal_074.jpg",
+      "width": 128,
+      "height": 137,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        64.0,
+        73.0
+      ],
+      "area_px": 1760.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_075",
+      "class": "metal",
+      "file": "metal/metal_075.jpg",
+      "width": 128,
+      "height": 154,
+      "bbox_in_crop": [
+        45.0,
+        34.0,
+        38.0,
+        86.0
+      ],
+      "area_px": 2144.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_076",
+      "class": "metal",
+      "file": "metal/metal_076.jpg",
+      "width": 226,
+      "height": 128,
+      "bbox_in_crop": [
+        50.0,
+        43.0,
+        126.0,
+        42.0
+      ],
+      "area_px": 1137.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_077",
+      "class": "metal",
+      "file": "metal/metal_077.jpg",
+      "width": 436,
+      "height": 602,
+      "bbox_in_crop": [
+        97.0,
+        54.0,
+        242.0,
+        334.0
+      ],
+      "area_px": 6913.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_078",
+      "class": "metal",
+      "file": "metal/metal_078.jpg",
+      "width": 128,
+      "height": 194,
+      "bbox_in_crop": [
+        35.0,
+        43.0,
+        58.0,
+        108.0
+      ],
+      "area_px": 1957.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_079",
+      "class": "metal",
+      "file": "metal/metal_079.jpg",
+      "width": 244,
+      "height": 342,
+      "bbox_in_crop": [
+        54.0,
+        76.0,
+        136.0,
+        190.0
+      ],
+      "area_px": 5487.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_080",
+      "class": "metal",
+      "file": "metal/metal_080.jpg",
+      "width": 328,
+      "height": 224,
+      "bbox_in_crop": [
+        73.0,
+        50.0,
+        182.0,
+        124.0
+      ],
+      "area_px": 4698.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_081",
+      "class": "metal",
+      "file": "metal/metal_081.jpg",
+      "width": 142,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        38.0,
+        78.0,
+        51.0
+      ],
+      "area_px": 1938.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_082",
+      "class": "metal",
+      "file": "metal/metal_082.jpg",
+      "width": 128,
+      "height": 163,
+      "bbox_in_crop": [
+        52.0,
+        36.0,
+        24.0,
+        91.0
+      ],
+      "area_px": 1020.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_083",
+      "class": "metal",
+      "file": "metal/metal_083.jpg",
+      "width": 128,
+      "height": 211,
+      "bbox_in_crop": [
+        42.0,
+        47.0,
+        44.0,
+        117.0
+      ],
+      "area_px": 2019.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_084",
+      "class": "metal",
+      "file": "metal/metal_084.jpg",
+      "width": 132,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        46.0,
+        68.0,
+        36.0
+      ],
+      "area_px": 929.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_085",
+      "class": "metal",
+      "file": "metal/metal_085.jpg",
+      "width": 128,
+      "height": 131,
+      "bbox_in_crop": [
+        35.0,
+        32.0,
+        58.0,
+        67.0
+      ],
+      "area_px": 1342.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_086",
+      "class": "metal",
+      "file": "metal/metal_086.jpg",
+      "width": 128,
+      "height": 162,
+      "bbox_in_crop": [
+        41.0,
+        36.0,
+        46.0,
+        90.0
+      ],
+      "area_px": 1986.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_087",
+      "class": "metal",
+      "file": "metal/metal_087.jpg",
+      "width": 270,
+      "height": 128,
+      "bbox_in_crop": [
+        60.0,
+        42.0,
+        150.0,
+        44.0
+      ],
+      "area_px": 3963.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_088",
+      "class": "metal",
+      "file": "metal/metal_088.jpg",
+      "width": 134,
+      "height": 257,
+      "bbox_in_crop": [
+        32.0,
+        57.0,
+        70.0,
+        143.0
+      ],
+      "area_px": 3204.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_089",
+      "class": "metal",
+      "file": "metal/metal_089.jpg",
+      "width": 139,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        48.0,
+        75.0,
+        32.0
+      ],
+      "area_px": 942.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_090",
+      "class": "metal",
+      "file": "metal/metal_090.jpg",
+      "width": 278,
+      "height": 128,
+      "bbox_in_crop": [
+        62.0,
+        41.0,
+        154.0,
+        45.0
+      ],
+      "area_px": 2392.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_091",
+      "class": "metal",
+      "file": "metal/metal_091.jpg",
+      "width": 211,
+      "height": 128,
+      "bbox_in_crop": [
+        47.0,
+        40.0,
+        117.0,
+        49.0
+      ],
+      "area_px": 2232.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_092",
+      "class": "metal",
+      "file": "metal/metal_092.jpg",
+      "width": 128,
+      "height": 316,
+      "bbox_in_crop": [
+        32.0,
+        70.0,
+        64.0,
+        176.0
+      ],
+      "area_px": 2702.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_093",
+      "class": "metal",
+      "file": "metal/metal_093.jpg",
+      "width": 261,
+      "height": 166,
+      "bbox_in_crop": [
+        58.0,
+        37.0,
+        145.0,
+        92.0
+      ],
+      "area_px": 2316.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_094",
+      "class": "metal",
+      "file": "metal/metal_094.jpg",
+      "width": 138,
+      "height": 274,
+      "bbox_in_crop": [
+        32.0,
+        61.0,
+        74.0,
+        152.0
+      ],
+      "area_px": 3158.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_095",
+      "class": "metal",
+      "file": "metal/metal_095.jpg",
+      "width": 140,
+      "height": 140,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        76.0,
+        76.0
+      ],
+      "area_px": 1421.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_096",
+      "class": "metal",
+      "file": "metal/metal_096.jpg",
+      "width": 130,
+      "height": 229,
+      "bbox_in_crop": [
+        32.0,
+        36.0,
+        66.0,
+        127.0
+      ],
+      "area_px": 3989.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_097",
+      "class": "metal",
+      "file": "metal/metal_097.jpg",
+      "width": 341,
+      "height": 193,
+      "bbox_in_crop": [
+        76.0,
+        43.0,
+        189.0,
+        107.0
+      ],
+      "area_px": 3692.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_098",
+      "class": "metal",
+      "file": "metal/metal_098.jpg",
+      "width": 144,
+      "height": 141,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        80.0,
+        77.0
+      ],
+      "area_px": 1060.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_099",
+      "class": "metal",
+      "file": "metal/metal_099.jpg",
+      "width": 319,
+      "height": 142,
+      "bbox_in_crop": [
+        71.0,
+        32.0,
+        177.0,
+        78.0
+      ],
+      "area_px": 1359.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "metal_100",
+      "class": "metal",
+      "file": "metal/metal_100.jpg",
+      "width": 253,
+      "height": 128,
+      "bbox_in_crop": [
+        56.0,
+        47.0,
+        141.0,
+        33.0
+      ],
+      "area_px": 1020.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_001",
+      "class": "plastic",
+      "file": "plastic/plastic_001.jpg",
+      "width": 284,
+      "height": 296,
+      "bbox_in_crop": [
+        63.0,
+        66.0,
+        158.0,
+        164.0
+      ],
+      "area_px": 14956.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_002",
+      "class": "plastic",
+      "file": "plastic/plastic_002.jpg",
+      "width": 166,
+      "height": 128,
+      "bbox_in_crop": [
+        37.0,
+        41.0,
+        92.0,
+        45.0
+      ],
+      "area_px": 2254.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_003",
+      "class": "plastic",
+      "file": "plastic/plastic_003.jpg",
+      "width": 137,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        40.0,
+        73.0,
+        47.0
+      ],
+      "area_px": 1809.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_004",
+      "class": "plastic",
+      "file": "plastic/plastic_004.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        33.0,
+        37.0,
+        63.0,
+        54.0
+      ],
+      "area_px": 1760.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_005",
+      "class": "plastic",
+      "file": "plastic/plastic_005.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        35.0,
+        51.0,
+        59.0,
+        26.0
+      ],
+      "area_px": 1205.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_006",
+      "class": "plastic",
+      "file": "plastic/plastic_006.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        44.0,
+        40.0,
+        39.0,
+        48.0
+      ],
+      "area_px": 1344.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_007",
+      "class": "plastic",
+      "file": "plastic/plastic_007.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        42.0,
+        45.0,
+        44.0,
+        39.0
+      ],
+      "area_px": 1377.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_008",
+      "class": "plastic",
+      "file": "plastic/plastic_008.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        40.0,
+        45.0,
+        49.0,
+        38.0
+      ],
+      "area_px": 1553.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_009",
+      "class": "plastic",
+      "file": "plastic/plastic_009.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        37.0,
+        45.0,
+        54.0,
+        37.0
+      ],
+      "area_px": 1074.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_010",
+      "class": "plastic",
+      "file": "plastic/plastic_010.jpg",
+      "width": 135,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        44.0,
+        71.0,
+        39.0
+      ],
+      "area_px": 1655.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_011",
+      "class": "plastic",
+      "file": "plastic/plastic_011.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        35.0,
+        42.0,
+        58.0,
+        43.0
+      ],
+      "area_px": 1534.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_012",
+      "class": "plastic",
+      "file": "plastic/plastic_012.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        48.0,
+        41.0,
+        32.0,
+        45.0
+      ],
+      "area_px": 1216.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_013",
+      "class": "plastic",
+      "file": "plastic/plastic_013.jpg",
+      "width": 139,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        75.0,
+        55.0
+      ],
+      "area_px": 2869.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_014",
+      "class": "plastic",
+      "file": "plastic/plastic_014.jpg",
+      "width": 137,
+      "height": 189,
+      "bbox_in_crop": [
+        32.0,
+        42.0,
+        73.0,
+        105.0
+      ],
+      "area_px": 5334.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_015",
+      "class": "plastic",
+      "file": "plastic/plastic_015.jpg",
+      "width": 257,
+      "height": 194,
+      "bbox_in_crop": [
+        57.0,
+        43.0,
+        143.0,
+        108.0
+      ],
+      "area_px": 8369.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_016",
+      "class": "plastic",
+      "file": "plastic/plastic_016.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        34.0,
+        48.0,
+        60.0,
+        33.0
+      ],
+      "area_px": 1612.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_017",
+      "class": "plastic",
+      "file": "plastic/plastic_017.jpg",
+      "width": 134,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        41.0,
+        70.0,
+        46.0
+      ],
+      "area_px": 2421.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_018",
+      "class": "plastic",
+      "file": "plastic/plastic_018.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        37.0,
+        45.0,
+        55.0,
+        38.0
+      ],
+      "area_px": 1655.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_019",
+      "class": "plastic",
+      "file": "plastic/plastic_019.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        39.0,
+        48.0,
+        50.0,
+        32.0
+      ],
+      "area_px": 1000.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_020",
+      "class": "plastic",
+      "file": "plastic/plastic_020.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        38.0,
+        40.0,
+        52.0,
+        49.0
+      ],
+      "area_px": 1604.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_021",
+      "class": "plastic",
+      "file": "plastic/plastic_021.jpg",
+      "width": 128,
+      "height": 139,
+      "bbox_in_crop": [
+        34.0,
+        32.0,
+        61.0,
+        75.0
+      ],
+      "area_px": 3355.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_022",
+      "class": "plastic",
+      "file": "plastic/plastic_022.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        35.0,
+        32.0,
+        59.0,
+        64.0
+      ],
+      "area_px": 2569.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_023",
+      "class": "plastic",
+      "file": "plastic/plastic_023.jpg",
+      "width": 140,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        33.0,
+        76.0,
+        62.0
+      ],
+      "area_px": 3490.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_024",
+      "class": "plastic",
+      "file": "plastic/plastic_024.jpg",
+      "width": 128,
+      "height": 135,
+      "bbox_in_crop": [
+        39.0,
+        32.0,
+        50.0,
+        71.0
+      ],
+      "area_px": 2776.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_025",
+      "class": "plastic",
+      "file": "plastic/plastic_025.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        44.0,
+        43.0,
+        40.0,
+        43.0
+      ],
+      "area_px": 1056.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_026",
+      "class": "plastic",
+      "file": "plastic/plastic_026.jpg",
+      "width": 152,
+      "height": 128,
+      "bbox_in_crop": [
+        34.0,
+        34.0,
+        84.0,
+        59.0
+      ],
+      "area_px": 2852.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_027",
+      "class": "plastic",
+      "file": "plastic/plastic_027.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        38.0,
+        44.0,
+        52.0,
+        41.0
+      ],
+      "area_px": 1392.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_028",
+      "class": "plastic",
+      "file": "plastic/plastic_028.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        33.0,
+        39.0,
+        62.0,
+        50.0
+      ],
+      "area_px": 2027.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_029",
+      "class": "plastic",
+      "file": "plastic/plastic_029.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        36.0,
+        46.0,
+        56.0,
+        35.0
+      ],
+      "area_px": 1365.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_030",
+      "class": "plastic",
+      "file": "plastic/plastic_030.jpg",
+      "width": 141,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        36.0,
+        77.0,
+        55.0
+      ],
+      "area_px": 1859.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_031",
+      "class": "plastic",
+      "file": "plastic/plastic_031.jpg",
+      "width": 128,
+      "height": 129,
+      "bbox_in_crop": [
+        36.0,
+        32.0,
+        56.0,
+        65.0
+      ],
+      "area_px": 2239.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_032",
+      "class": "plastic",
+      "file": "plastic/plastic_032.jpg",
+      "width": 143,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        46.0,
+        79.0,
+        37.0
+      ],
+      "area_px": 2009.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_033",
+      "class": "plastic",
+      "file": "plastic/plastic_033.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        46.0,
+        38.0,
+        35.0,
+        53.0
+      ],
+      "area_px": 1381.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_034",
+      "class": "plastic",
+      "file": "plastic/plastic_034.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        41.0,
+        48.0,
+        46.0,
+        31.0
+      ],
+      "area_px": 1145.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_035",
+      "class": "plastic",
+      "file": "plastic/plastic_035.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        44.0,
+        35.0,
+        41.0,
+        58.0
+      ],
+      "area_px": 1760.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_036",
+      "class": "plastic",
+      "file": "plastic/plastic_036.jpg",
+      "width": 138,
+      "height": 148,
+      "bbox_in_crop": [
+        32.0,
+        33.0,
+        74.0,
+        82.0
+      ],
+      "area_px": 3185.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_037",
+      "class": "plastic",
+      "file": "plastic/plastic_037.jpg",
+      "width": 128,
+      "height": 129,
+      "bbox_in_crop": [
+        37.0,
+        32.0,
+        55.0,
+        65.0
+      ],
+      "area_px": 1342.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_038",
+      "class": "plastic",
+      "file": "plastic/plastic_038.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        33.0,
+        35.0,
+        62.0,
+        57.0
+      ],
+      "area_px": 2922.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_039",
+      "class": "plastic",
+      "file": "plastic/plastic_039.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        38.0,
+        52.0,
+        51.0,
+        25.0
+      ],
+      "area_px": 1004.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_040",
+      "class": "plastic",
+      "file": "plastic/plastic_040.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        47.0,
+        43.0,
+        34.0,
+        43.0
+      ],
+      "area_px": 1002.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_041",
+      "class": "plastic",
+      "file": "plastic/plastic_041.jpg",
+      "width": 163,
+      "height": 188,
+      "bbox_in_crop": [
+        36.0,
+        42.0,
+        91.0,
+        104.0
+      ],
+      "area_px": 4614.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_042",
+      "class": "plastic",
+      "file": "plastic/plastic_042.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        33.0,
+        36.0,
+        62.0,
+        56.0
+      ],
+      "area_px": 1925.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_043",
+      "class": "plastic",
+      "file": "plastic/plastic_043.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        43.0,
+        47.0,
+        41.0,
+        34.0
+      ],
+      "area_px": 1092.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_044",
+      "class": "plastic",
+      "file": "plastic/plastic_044.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        37.0,
+        41.0,
+        54.0,
+        45.0
+      ],
+      "area_px": 1227.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_045",
+      "class": "plastic",
+      "file": "plastic/plastic_045.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        48.0,
+        42.0,
+        31.0,
+        44.0
+      ],
+      "area_px": 1050.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_046",
+      "class": "plastic",
+      "file": "plastic/plastic_046.jpg",
+      "width": 145,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        39.0,
+        81.0,
+        50.0
+      ],
+      "area_px": 2466.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_047",
+      "class": "plastic",
+      "file": "plastic/plastic_047.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        36.0,
+        41.0,
+        57.0,
+        46.0
+      ],
+      "area_px": 1676.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_048",
+      "class": "plastic",
+      "file": "plastic/plastic_048.jpg",
+      "width": 135,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        40.0,
+        71.0,
+        48.0
+      ],
+      "area_px": 2429.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_049",
+      "class": "plastic",
+      "file": "plastic/plastic_049.jpg",
+      "width": 133,
+      "height": 136,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        69.0,
+        72.0
+      ],
+      "area_px": 3049.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_050",
+      "class": "plastic",
+      "file": "plastic/plastic_050.jpg",
+      "width": 141,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        38.0,
+        77.0,
+        53.0
+      ],
+      "area_px": 3191.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_051",
+      "class": "plastic",
+      "file": "plastic/plastic_051.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        42.0,
+        39.0,
+        45.0,
+        50.0
+      ],
+      "area_px": 1644.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_052",
+      "class": "plastic",
+      "file": "plastic/plastic_052.jpg",
+      "width": 212,
+      "height": 180,
+      "bbox_in_crop": [
+        47.0,
+        40.0,
+        118.0,
+        100.0
+      ],
+      "area_px": 6195.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_053",
+      "class": "plastic",
+      "file": "plastic/plastic_053.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        33.0,
+        44.0,
+        61.0,
+        40.0
+      ],
+      "area_px": 1217.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_054",
+      "class": "plastic",
+      "file": "plastic/plastic_054.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        37.0,
+        32.0,
+        53.0,
+        63.0
+      ],
+      "area_px": 1946.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_055",
+      "class": "plastic",
+      "file": "plastic/plastic_055.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        40.0,
+        44.0,
+        48.0,
+        39.0
+      ],
+      "area_px": 1194.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_056",
+      "class": "plastic",
+      "file": "plastic/plastic_056.jpg",
+      "width": 129,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        41.0,
+        65.0,
+        47.0
+      ],
+      "area_px": 1453.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_057",
+      "class": "plastic",
+      "file": "plastic/plastic_057.jpg",
+      "width": 135,
+      "height": 130,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        71.0,
+        66.0
+      ],
+      "area_px": 2142.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_058",
+      "class": "plastic",
+      "file": "plastic/plastic_058.jpg",
+      "width": 153,
+      "height": 193,
+      "bbox_in_crop": [
+        34.0,
+        43.0,
+        85.0,
+        107.0
+      ],
+      "area_px": 5048.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_059",
+      "class": "plastic",
+      "file": "plastic/plastic_059.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        35.0,
+        46.0,
+        58.0,
+        37.0
+      ],
+      "area_px": 1434.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_060",
+      "class": "plastic",
+      "file": "plastic/plastic_060.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        42.0,
+        51.0,
+        45.0,
+        36.0
+      ],
+      "area_px": 1247.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_061",
+      "class": "plastic",
+      "file": "plastic/plastic_061.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        46.0,
+        50.0,
+        36.0,
+        44.0
+      ],
+      "area_px": 1119.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_062",
+      "class": "plastic",
+      "file": "plastic/plastic_062.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        40.0,
+        39.0,
+        47.0,
+        51.0
+      ],
+      "area_px": 1714.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_063",
+      "class": "plastic",
+      "file": "plastic/plastic_063.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        37.0,
+        39.0,
+        55.0,
+        51.0
+      ],
+      "area_px": 2192.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_064",
+      "class": "plastic",
+      "file": "plastic/plastic_064.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        40.0,
+        43.0,
+        48.0,
+        42.0
+      ],
+      "area_px": 1230.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_065",
+      "class": "plastic",
+      "file": "plastic/plastic_065.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        37.0,
+        64.0,
+        53.0
+      ],
+      "area_px": 2074.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_066",
+      "class": "plastic",
+      "file": "plastic/plastic_066.jpg",
+      "width": 128,
+      "height": 134,
+      "bbox_in_crop": [
+        41.0,
+        32.0,
+        46.0,
+        70.0
+      ],
+      "area_px": 1973.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_067",
+      "class": "plastic",
+      "file": "plastic/plastic_067.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        42.0,
+        45.0,
+        44.0,
+        39.0
+      ],
+      "area_px": 1291.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_068",
+      "class": "plastic",
+      "file": "plastic/plastic_068.jpg",
+      "width": 152,
+      "height": 128,
+      "bbox_in_crop": [
+        34.0,
+        40.0,
+        84.0,
+        48.0
+      ],
+      "area_px": 1806.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_069",
+      "class": "plastic",
+      "file": "plastic/plastic_069.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        41.0,
+        48.0,
+        46.0,
+        32.0
+      ],
+      "area_px": 1186.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_070",
+      "class": "plastic",
+      "file": "plastic/plastic_070.jpg",
+      "width": 128,
+      "height": 132,
+      "bbox_in_crop": [
+        37.0,
+        32.0,
+        54.0,
+        68.0
+      ],
+      "area_px": 2726.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_071",
+      "class": "plastic",
+      "file": "plastic/plastic_071.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        41.0,
+        43.0,
+        47.0,
+        41.0
+      ],
+      "area_px": 1477.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_072",
+      "class": "plastic",
+      "file": "plastic/plastic_072.jpg",
+      "width": 134,
+      "height": 137,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        70.0,
+        73.0
+      ],
+      "area_px": 3284.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_073",
+      "class": "plastic",
+      "file": "plastic/plastic_073.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        39.0,
+        51.0,
+        51.0,
+        27.0
+      ],
+      "area_px": 1030.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_074",
+      "class": "plastic",
+      "file": "plastic/plastic_074.jpg",
+      "width": 238,
+      "height": 128,
+      "bbox_in_crop": [
+        53.0,
+        37.0,
+        132.0,
+        53.0
+      ],
+      "area_px": 3355.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_075",
+      "class": "plastic",
+      "file": "plastic/plastic_075.jpg",
+      "width": 257,
+      "height": 136,
+      "bbox_in_crop": [
+        57.0,
+        32.0,
+        143.0,
+        72.0
+      ],
+      "area_px": 5465.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_076",
+      "class": "plastic",
+      "file": "plastic/plastic_076.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        45.0,
+        36.0,
+        37.0,
+        56.0
+      ],
+      "area_px": 1531.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_077",
+      "class": "plastic",
+      "file": "plastic/plastic_077.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        39.0,
+        36.0,
+        50.0,
+        57.0
+      ],
+      "area_px": 1978.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_078",
+      "class": "plastic",
+      "file": "plastic/plastic_078.jpg",
+      "width": 131,
+      "height": 153,
+      "bbox_in_crop": [
+        32.0,
+        34.0,
+        67.0,
+        85.0
+      ],
+      "area_px": 4125.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_079",
+      "class": "plastic",
+      "file": "plastic/plastic_079.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        43.0,
+        45.0,
+        41.0,
+        38.0
+      ],
+      "area_px": 1135.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_080",
+      "class": "plastic",
+      "file": "plastic/plastic_080.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        43.0,
+        48.0,
+        42.0,
+        32.0
+      ],
+      "area_px": 1014.0,
+      "polygon_in_crop": []
+    },
+    {
+      "id": "plastic_081",
+      "class": "plastic",
+      "file": "plastic/plastic_081.jpg",
+      "width": 136,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        41.0,
+        72.0,
+        47.0
+      ],
+      "area_px": 2275.0,
+      "polygon_in_crop": [
+        [
+          103.0,
+          49.0,
+          96.0,
+          44.0,
+          80.0,
+          41.0,
+          73.0,
+          41.0,
+          66.0,
+          44.0,
+          43.0,
+          46.0,
+          37.0,
+          54.0,
+          32.0,
+          65.0,
+          35.0,
+          86.0,
+          51.0,
+          86.0,
+          67.0,
+          80.0,
+          87.0,
+          67.0,
+          93.0,
+          66.0,
+          97.0,
+          62.0,
+          99.0,
+          57.0,
+          102.0,
+          55.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_082",
+      "class": "plastic",
+      "file": "plastic/plastic_082.jpg",
+      "width": 157,
+      "height": 128,
+      "bbox_in_crop": [
+        35.0,
+        37.0,
+        87.0,
+        54.0
+      ],
+      "area_px": 3409.0,
+      "polygon_in_crop": [
+        [
+          36.0,
+          84.0,
+          39.0,
+          89.0,
+          47.0,
+          90.0,
+          54.0,
+          84.0,
+          56.0,
+          77.0,
+          59.0,
+          77.0,
+          62.0,
+          81.0,
+          59.0,
+          82.0,
+          59.0,
+          85.0,
+          61.0,
+          87.0,
+          73.0,
+          84.0,
+          88.0,
+          84.0,
+          101.0,
+          77.0,
+          105.0,
+          79.0,
+          106.0,
+          78.0,
+          103.0,
+          76.0,
+          120.0,
+          60.0,
+          121.0,
+          54.0,
+          115.0,
+          46.0,
+          96.0,
+          37.0,
+          72.0,
+          38.0,
+          57.0,
+          44.0,
+          52.0,
+          39.0,
+          49.0,
+          39.0,
+          47.0,
+          37.0,
+          39.0,
+          37.0,
+          41.0,
+          39.0,
+          37.0,
+          42.0,
+          45.0,
+          50.0,
+          45.0,
+          54.0,
+          35.0,
+          69.0,
+          37.0,
+          81.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_083",
+      "class": "plastic",
+      "file": "plastic/plastic_083.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        41.0,
+        38.0,
+        46.0,
+        52.0
+      ],
+      "area_px": 1465.0,
+      "polygon_in_crop": [
+        [
+          42.0,
+          48.0,
+          42.0,
+          55.0,
+          68.0,
+          86.0,
+          75.0,
+          89.0,
+          81.0,
+          89.0,
+          85.0,
+          87.0,
+          85.0,
+          68.0,
+          81.0,
+          55.0,
+          76.0,
+          48.0,
+          62.0,
+          38.0,
+          54.0,
+          38.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_084",
+      "class": "plastic",
+      "file": "plastic/plastic_084.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        43.0,
+        45.0,
+        42.0,
+        39.0
+      ],
+      "area_px": 1240.0,
+      "polygon_in_crop": [
+        [
+          76.0,
+          46.0,
+          64.0,
+          45.0,
+          58.0,
+          47.0,
+          44.0,
+          62.0,
+          44.0,
+          73.0,
+          49.0,
+          78.0,
+          63.0,
+          83.0,
+          72.0,
+          82.0,
+          81.0,
+          78.0,
+          83.0,
+          76.0,
+          84.0,
+          63.0,
+          80.0,
+          55.0,
+          79.0,
+          49.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_085",
+      "class": "plastic",
+      "file": "plastic/plastic_085.jpg",
+      "width": 128,
+      "height": 157,
+      "bbox_in_crop": [
+        35.0,
+        35.0,
+        59.0,
+        87.0
+      ],
+      "area_px": 3676.0,
+      "polygon_in_crop": [
+        [
+          61.0,
+          35.0,
+          55.0,
+          38.0,
+          48.0,
+          47.0,
+          41.0,
+          49.0,
+          38.0,
+          52.0,
+          36.0,
+          60.0,
+          35.0,
+          84.0,
+          40.0,
+          94.0,
+          39.0,
+          96.0,
+          42.0,
+          99.0,
+          56.0,
+          108.0,
+          66.0,
+          119.0,
+          79.0,
+          121.0,
+          83.0,
+          120.0,
+          93.0,
+          111.0,
+          91.0,
+          108.0,
+          93.0,
+          107.0,
+          92.0,
+          101.0,
+          87.0,
+          96.0,
+          88.0,
+          94.0,
+          85.0,
+          91.0,
+          86.0,
+          89.0,
+          81.0,
+          81.0,
+          82.0,
+          74.0,
+          88.0,
+          69.0,
+          86.0,
+          42.0,
+          84.0,
+          38.0,
+          70.0,
+          38.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_086",
+      "class": "plastic",
+      "file": "plastic/plastic_086.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        43.0,
+        48.0,
+        42.0,
+        32.0
+      ],
+      "area_px": 955.0,
+      "polygon_in_crop": [
+        [
+          43.0,
+          56.0,
+          43.0,
+          61.0,
+          46.0,
+          64.0,
+          47.0,
+          68.0,
+          55.0,
+          75.0,
+          60.0,
+          74.0,
+          64.0,
+          78.0,
+          77.0,
+          79.0,
+          84.0,
+          70.0,
+          82.0,
+          59.0,
+          74.0,
+          52.0,
+          54.0,
+          48.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_087",
+      "class": "plastic",
+      "file": "plastic/plastic_087.jpg",
+      "width": 148,
+      "height": 154,
+      "bbox_in_crop": [
+        33.0,
+        34.0,
+        82.0,
+        86.0
+      ],
+      "area_px": 4455.0,
+      "polygon_in_crop": [
+        [
+          42.0,
+          36.0,
+          34.0,
+          44.0,
+          34.0,
+          59.0,
+          39.0,
+          75.0,
+          47.0,
+          88.0,
+          55.0,
+          109.0,
+          62.0,
+          116.0,
+          71.0,
+          119.0,
+          85.0,
+          119.0,
+          96.0,
+          116.0,
+          101.0,
+          111.0,
+          105.0,
+          100.0,
+          112.0,
+          94.0,
+          112.0,
+          89.0,
+          114.0,
+          88.0,
+          112.0,
+          86.0,
+          112.0,
+          82.0,
+          109.0,
+          78.0,
+          106.0,
+          68.0,
+          78.0,
+          48.0,
+          62.0,
+          45.0,
+          48.0,
+          34.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_088",
+      "class": "plastic",
+      "file": "plastic/plastic_088.jpg",
+      "width": 131,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        46.0,
+        67.0,
+        36.0
+      ],
+      "area_px": 1485.0,
+      "polygon_in_crop": [
+        [
+          97.0,
+          48.0,
+          93.0,
+          46.0,
+          83.0,
+          46.0,
+          66.0,
+          51.0,
+          37.0,
+          64.0,
+          32.0,
+          68.0,
+          32.0,
+          70.0,
+          39.0,
+          76.0,
+          50.0,
+          81.0,
+          59.0,
+          81.0,
+          86.0,
+          71.0,
+          95.0,
+          65.0,
+          97.0,
+          62.0,
+          98.0,
+          55.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_089",
+      "class": "plastic",
+      "file": "plastic/plastic_089.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        42.0,
+        41.0,
+        44.0,
+        47.0
+      ],
+      "area_px": 1675.0,
+      "polygon_in_crop": [
+        [
+          75.0,
+          42.0,
+          57.0,
+          42.0,
+          48.0,
+          48.0,
+          43.0,
+          58.0,
+          42.0,
+          72.0,
+          45.0,
+          80.0,
+          49.0,
+          84.0,
+          56.0,
+          87.0,
+          67.0,
+          87.0,
+          77.0,
+          83.0,
+          81.0,
+          79.0,
+          85.0,
+          68.0,
+          85.0,
+          60.0,
+          80.0,
+          45.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_090",
+      "class": "plastic",
+      "file": "plastic/plastic_090.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        43.0,
+        45.0,
+        43.0,
+        39.0
+      ],
+      "area_px": 994.0,
+      "polygon_in_crop": [
+        [
+          48.0,
+          51.0,
+          43.0,
+          65.0,
+          45.0,
+          71.0,
+          58.0,
+          75.0,
+          72.0,
+          82.0,
+          84.0,
+          82.0,
+          84.0,
+          73.0,
+          81.0,
+          67.0,
+          73.0,
+          61.0,
+          68.0,
+          51.0,
+          63.0,
+          46.0,
+          58.0,
+          45.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_091",
+      "class": "plastic",
+      "file": "plastic/plastic_091.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        49.0,
+        34.0,
+        31.0,
+        60.0
+      ],
+      "area_px": 1495.0,
+      "polygon_in_crop": [
+        [
+          70.0,
+          34.0,
+          55.0,
+          35.0,
+          49.0,
+          40.0,
+          49.0,
+          43.0,
+          53.0,
+          49.0,
+          53.0,
+          57.0,
+          49.0,
+          65.0,
+          49.0,
+          73.0,
+          51.0,
+          77.0,
+          52.0,
+          89.0,
+          54.0,
+          92.0,
+          57.0,
+          93.0,
+          69.0,
+          91.0,
+          75.0,
+          83.0,
+          78.0,
+          74.0,
+          79.0,
+          64.0,
+          77.0,
+          62.0,
+          76.0,
+          57.0,
+          76.0,
+          44.0,
+          74.0,
+          37.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_092",
+      "class": "plastic",
+      "file": "plastic/plastic_092.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        40.0,
+        44.0,
+        47.0,
+        41.0
+      ],
+      "area_px": 1248.0,
+      "polygon_in_crop": [
+        [
+          41.0,
+          52.0,
+          40.0,
+          57.0,
+          43.0,
+          64.0,
+          49.0,
+          71.0,
+          63.0,
+          82.0,
+          72.0,
+          84.0,
+          85.0,
+          77.0,
+          86.0,
+          69.0,
+          84.0,
+          64.0,
+          67.0,
+          47.0,
+          61.0,
+          44.0,
+          49.0,
+          46.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_093",
+      "class": "plastic",
+      "file": "plastic/plastic_093.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        38.0,
+        35.0,
+        52.0,
+        58.0
+      ],
+      "area_px": 1828.0,
+      "polygon_in_crop": [
+        [
+          50.0,
+          36.0,
+          38.0,
+          48.0,
+          38.0,
+          53.0,
+          40.0,
+          57.0,
+          53.0,
+          71.0,
+          58.0,
+          79.0,
+          72.0,
+          92.0,
+          84.0,
+          91.0,
+          88.0,
+          88.0,
+          89.0,
+          84.0,
+          88.0,
+          68.0,
+          82.0,
+          57.0,
+          76.0,
+          54.0,
+          72.0,
+          47.0,
+          73.0,
+          44.0,
+          67.0,
+          39.0,
+          67.0,
+          37.0,
+          56.0,
+          35.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_094",
+      "class": "plastic",
+      "file": "plastic/plastic_094.jpg",
+      "width": 133,
+      "height": 138,
+      "bbox_in_crop": [
+        32.0,
+        32.0,
+        69.0,
+        74.0
+      ],
+      "area_px": 3749.0,
+      "polygon_in_crop": [
+        [
+          36.0,
+          48.0,
+          32.0,
+          59.0,
+          33.0,
+          71.0,
+          41.0,
+          79.0,
+          46.0,
+          92.0,
+          50.0,
+          98.0,
+          63.0,
+          102.0,
+          85.0,
+          105.0,
+          95.0,
+          105.0,
+          100.0,
+          102.0,
+          100.0,
+          87.0,
+          98.0,
+          81.0,
+          96.0,
+          57.0,
+          92.0,
+          48.0,
+          76.0,
+          33.0,
+          68.0,
+          32.0,
+          61.0,
+          41.0,
+          41.0,
+          44.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_095",
+      "class": "plastic",
+      "file": "plastic/plastic_095.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        41.0,
+        47.0,
+        45.0,
+        33.0
+      ],
+      "area_px": 989.0,
+      "polygon_in_crop": [
+        [
+          41.0,
+          63.0,
+          43.0,
+          68.0,
+          53.0,
+          77.0,
+          59.0,
+          79.0,
+          66.0,
+          78.0,
+          72.0,
+          73.0,
+          85.0,
+          72.0,
+          85.0,
+          69.0,
+          77.0,
+          58.0,
+          75.0,
+          51.0,
+          68.0,
+          48.0,
+          57.0,
+          47.0,
+          48.0,
+          53.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_096",
+      "class": "plastic",
+      "file": "plastic/plastic_096.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        38.0,
+        46.0,
+        53.0,
+        35.0
+      ],
+      "area_px": 1053.0,
+      "polygon_in_crop": [
+        [
+          38.0,
+          60.0,
+          38.0,
+          62.0,
+          41.0,
+          64.0,
+          60.0,
+          65.0,
+          63.0,
+          68.0,
+          61.0,
+          72.0,
+          61.0,
+          77.0,
+          74.0,
+          80.0,
+          83.0,
+          75.0,
+          90.0,
+          63.0,
+          88.0,
+          58.0,
+          81.0,
+          55.0,
+          72.0,
+          48.0,
+          66.0,
+          46.0,
+          59.0,
+          46.0,
+          51.0,
+          50.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_097",
+      "class": "plastic",
+      "file": "plastic/plastic_097.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        46.0,
+        45.0,
+        36.0,
+        38.0
+      ],
+      "area_px": 1082.0,
+      "polygon_in_crop": [
+        [
+          63.0,
+          45.0,
+          53.0,
+          53.0,
+          47.0,
+          65.0,
+          46.0,
+          76.0,
+          49.0,
+          79.0,
+          72.0,
+          82.0,
+          76.0,
+          80.0,
+          81.0,
+          73.0,
+          81.0,
+          57.0,
+          76.0,
+          47.0,
+          72.0,
+          45.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_098",
+      "class": "plastic",
+      "file": "plastic/plastic_098.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        40.0,
+        33.0,
+        47.0,
+        63.0
+      ],
+      "area_px": 2285.0,
+      "polygon_in_crop": [
+        [
+          45.0,
+          34.0,
+          40.0,
+          45.0,
+          40.0,
+          57.0,
+          43.0,
+          77.0,
+          46.0,
+          80.0,
+          56.0,
+          84.0,
+          68.0,
+          94.0,
+          78.0,
+          95.0,
+          82.0,
+          93.0,
+          86.0,
+          83.0,
+          85.0,
+          49.0,
+          82.0,
+          42.0,
+          73.0,
+          41.0,
+          57.0,
+          34.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_099",
+      "class": "plastic",
+      "file": "plastic/plastic_099.jpg",
+      "width": 134,
+      "height": 128,
+      "bbox_in_crop": [
+        32.0,
+        42.0,
+        70.0,
+        43.0
+      ],
+      "area_px": 1911.0,
+      "polygon_in_crop": [
+        [
+          100.0,
+          46.0,
+          97.0,
+          43.0,
+          93.0,
+          42.0,
+          71.0,
+          45.0,
+          62.0,
+          49.0,
+          55.0,
+          55.0,
+          37.0,
+          60.0,
+          33.0,
+          66.0,
+          34.0,
+          70.0,
+          32.0,
+          73.0,
+          32.0,
+          77.0,
+          36.0,
+          82.0,
+          47.0,
+          84.0,
+          63.0,
+          83.0,
+          77.0,
+          77.0,
+          85.0,
+          69.0,
+          92.0,
+          66.0,
+          100.0,
+          57.0
+        ]
+      ]
+    },
+    {
+      "id": "plastic_100",
+      "class": "plastic",
+      "file": "plastic/plastic_100.jpg",
+      "width": 128,
+      "height": 128,
+      "bbox_in_crop": [
+        41.0,
+        45.0,
+        47.0,
+        37.0
+      ],
+      "area_px": 1231.0,
+      "polygon_in_crop": [
+        [
+          41.0,
+          51.0,
+          41.0,
+          56.0,
+          50.0,
+          69.0,
+          62.0,
+          79.0,
+          67.0,
+          81.0,
+          77.0,
+          80.0,
+          82.0,
+          78.0,
+          87.0,
+          73.0,
+          87.0,
+          60.0,
+          82.0,
+          50.0,
+          69.0,
+          48.0,
+          62.0,
+          45.0,
+          52.0,
+          50.0,
+          45.0,
+          49.0
+        ]
+      ]
+    }
+  ]
+}
