@@ -45,10 +45,11 @@ PR checklist:
 - Add any Python dependencies to `pyproject.toml` so `uv sync` installs everything needed.
 - If your weights are larger than 50 MB, download them automatically in `predict.py` instead of committing them to git.
 - Do not modify `data/` or `evaluate.py`.
-- Include your training / data-prep code and put a short summary in the PR description:
+- Put a short summary in the PR description:
   - Approach and why you chose it.
   - `val.mp4` score and inference speed (ms/frame and hardware; in production this runs on a Jetson at ~5-15 fps).
   - What did not work and what you would try next.
+- Bonus: include your training and data-prep scripts so we can verify your method.
 
 ## Output format
 
