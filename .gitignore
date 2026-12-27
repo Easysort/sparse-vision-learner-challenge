@@ -12,16 +12,17 @@ weights/
 *.pth
 *.onnx
 *.engine
-models/
+
+# Keep folder structure, ignore contents
+models/*
+!models/.gitkeep
 
 # Source data and generated artifacts
-original_data/
-datasets/
-candidates_final_1.0/
-candidates_final_2.0/
-candidates/
-candidates_preview/
-frames/
-tracks/
-outputs/
-gallery/
+datasets/*
+!datasets/.gitkeep
+candidates_final_1.0/*
+!candidates_final_1.0/.gitkeep
+candidates_final_2.0/*
+!candidates_final_2.0/.gitkeep
+annotations/outputs/*
+!annotations/outputs/.gitkeep

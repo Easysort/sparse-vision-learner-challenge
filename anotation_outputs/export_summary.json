@@ -1,0 +1,78 @@
+[
+  {
+    "video": "belt_01",
+    "frames": 732,
+    "width": 1280,
+    "height": 702,
+    "tracks": 698,
+    "boxes": 4258,
+    "uncertain_tracks": 122,
+    "xml": "cvat/belt_01.xml",
+    "previews": [
+      "preview/belt_01/f000324.jpg",
+      "preview/belt_01/f000144.jpg",
+      "preview/belt_01/f000325.jpg",
+      "preview/belt_01/f000148.jpg",
+      "preview/belt_01/f000326.jpg",
+      "preview/belt_01/f000036.jpg",
+      "preview/belt_01/f000000.jpg"
+    ]
+  },
+  {
+    "video": "belt_02",
+    "frames": 571,
+    "width": 1280,
+    "height": 676,
+    "tracks": 530,
+    "boxes": 1953,
+    "uncertain_tracks": 323,
+    "xml": "cvat/belt_02.xml",
+    "previews": [
+      "preview/belt_02/f000240.jpg",
+      "preview/belt_02/f000320.jpg",
+      "preview/belt_02/f000472.jpg",
+      "preview/belt_02/f000473.jpg",
+      "preview/belt_02/f000196.jpg",
+      "preview/belt_02/f000284.jpg",
+      "preview/belt_02/f000000.jpg"
+    ]
+  },
+  {
+    "video": "belt_03",
+    "frames": 572,
+    "width": 1280,
+    "height": 676,
+    "tracks": 248,
+    "boxes": 816,
+    "uncertain_tracks": 137,
+    "xml": "cvat/belt_03.xml",
+    "previews": [
+      "preview/belt_03/f000032.jpg",
+      "preview/belt_03/f000033.jpg",
+      "preview/belt_03/f000034.jpg",
+      "preview/belt_03/f000104.jpg",
+      "preview/belt_03/f000004.jpg",
+      "preview/belt_03/f000005.jpg",
+      "preview/belt_03/f000000.jpg"
+    ]
+  },
+  {
+    "video": "belt_04",
+    "frames": 451,
+    "width": 1280,
+    "height": 702,
+    "tracks": 176,
+    "boxes": 626,
+    "uncertain_tracks": 104,
+    "xml": "cvat/belt_04.xml",
+    "previews": [
+      "preview/belt_04/f000292.jpg",
+      "preview/belt_04/f000040.jpg",
+      "preview/belt_04/f000041.jpg",
+      "preview/belt_04/f000048.jpg",
+      "preview/belt_04/f000049.jpg",
+      "preview/belt_04/f000072.jpg",
+      "preview/belt_04/f000000.jpg"
+    ]
+  }
+]

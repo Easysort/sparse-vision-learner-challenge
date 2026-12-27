@@ -1,0 +1,10814 @@
+[
+  {
+    "video": "belt_01",
+    "track_id": 4,
+    "class": "metal",
+    "score": 0.7040483355522156,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      24,
+      25
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 15,
+    "class": "plastic",
+    "score": 0.6280652284622192,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 23,
+    "class": "plastic",
+    "score": 0.6528332233428955,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      36,
+      37
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 30,
+    "class": "plastic",
+    "score": 0.6410619020462036,
+    "num_frames": 9,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 35,
+    "class": "metal",
+    "score": 0.741870105266571,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 39,
+    "class": "metal",
+    "score": 0.6566648483276367,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      44,
+      45,
+      46
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 40,
+    "class": "plastic",
+    "score": 0.6494061350822449,
+    "num_frames": 9,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 41,
+    "class": "metal",
+    "score": 0.7718057632446289,
+    "num_frames": 7,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 42,
+    "class": "plastic",
+    "score": 0.6526810526847839,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      44,
+      45
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 43,
+    "class": "plastic",
+    "score": 0.6351369619369507,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      44,
+      45,
+      46
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 44,
+    "class": "metal",
+    "score": 0.7572164535522461,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 53,
+    "class": "plastic",
+    "score": 0.6227289438247681,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      52,
+      53,
+      54,
+      55
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 58,
+    "class": "plastic",
+    "score": 0.6800855994224548,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      56
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 59,
+    "class": "plastic",
+    "score": 0.6408228874206543,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 60,
+    "class": "plastic",
+    "score": 0.6608966588973999,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      56,
+      57
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 63,
+    "class": "plastic",
+    "score": 0.6227061748504639,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      64
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 67,
+    "class": "plastic",
+    "score": 0.6301380395889282,
+    "num_frames": 7,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 72,
+    "class": "metal",
+    "score": 0.658476710319519,
+    "num_frames": 4,
+    "reasons": [
+      "large_box"
+    ],
+    "frames": [
+      92,
+      93,
+      94,
+      95
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 77,
+    "class": "metal",
+    "score": 0.7303661704063416,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      96,
+      97,
+      98,
+      99
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 78,
+    "class": "metal",
+    "score": 0.8217025995254517,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      96,
+      97,
+      98
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 85,
+    "class": "plastic",
+    "score": 0.7010171413421631,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      108,
+      109,
+      110,
+      111,
+      112
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 91,
+    "class": "plastic",
+    "score": 0.6667581796646118,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      112,
+      113
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 94,
+    "class": "metal",
+    "score": 0.646740734577179,
+    "num_frames": 8,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 96,
+    "class": "plastic",
+    "score": 0.6392000913619995,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      116,
+      117
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 100,
+    "class": "plastic",
+    "score": 0.6435484886169434,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      116,
+      117,
+      118,
+      119
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 105,
+    "class": "plastic",
+    "score": 0.6427936553955078,
+    "num_frames": 7,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 106,
+    "class": "plastic",
+    "score": 0.6864003539085388,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      120,
+      121
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 107,
+    "class": "metal",
+    "score": 0.7237563729286194,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 124,
+    "class": "plastic",
+    "score": 0.6377497911453247,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      132,
+      133,
+      134
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 135,
+    "class": "plastic",
+    "score": 0.6261682510375977,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      136,
+      137,
+      138,
+      139,
+      140
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 137,
+    "class": "plastic",
+    "score": 0.6491825580596924,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      136,
+      137,
+      138,
+      139,
+      140
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 139,
+    "class": "plastic",
+    "score": 0.6240276098251343,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      136,
+      137,
+      138,
+      139,
+      140
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 145,
+    "class": "plastic",
+    "score": 0.6437820196151733,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 149,
+    "class": "plastic",
+    "score": 0.6369361877441406,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      140,
+      141,
+      142,
+      143,
+      144
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 158,
+    "class": "plastic",
+    "score": 0.7163719534873962,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 161,
+    "class": "plastic",
+    "score": 0.6418335437774658,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      148,
+      149,
+      150
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 167,
+    "class": "plastic",
+    "score": 0.6320443749427795,
+    "num_frames": 9,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 171,
+    "class": "plastic",
+    "score": 0.6346937417984009,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      152,
+      153
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 173,
+    "class": "metal",
+    "score": 0.6644808650016785,
+    "num_frames": 9,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 179,
+    "class": "plastic",
+    "score": 0.6409251689910889,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 185,
+    "class": "metal",
+    "score": 0.7284730672836304,
+    "num_frames": 7,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 194,
+    "class": "plastic",
+    "score": 0.6411923170089722,
+    "num_frames": 7,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 207,
+    "class": "plastic",
+    "score": 0.7361987829208374,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 208,
+    "class": "plastic",
+    "score": 0.6462891101837158,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      180,
+      181
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 211,
+    "class": "plastic",
+    "score": 0.6280512809753418,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      184
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 214,
+    "class": "plastic",
+    "score": 0.6763361692428589,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 222,
+    "class": "plastic",
+    "score": 0.627839207649231,
+    "num_frames": 10,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 231,
+    "class": "plastic",
+    "score": 0.6307705640792847,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      200,
+      201,
+      202,
+      203,
+      204
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 234,
+    "class": "plastic",
+    "score": 0.7859973311424255,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      204,
+      205,
+      206,
+      207
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 248,
+    "class": "plastic",
+    "score": 0.6350913643836975,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      216,
+      217,
+      218,
+      219
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 258,
+    "class": "metal",
+    "score": 0.7421987056732178,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      232,
+      233,
+      234,
+      235,
+      236
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 267,
+    "class": "metal",
+    "score": 0.6963469386100769,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      236,
+      237,
+      238,
+      239
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 269,
+    "class": "plastic",
+    "score": 0.6460113525390625,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      240,
+      241,
+      242,
+      243,
+      244
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 271,
+    "class": "plastic",
+    "score": 0.6602628827095032,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      244,
+      245
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 277,
+    "class": "metal",
+    "score": 0.7960261106491089,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      248,
+      249,
+      250,
+      251,
+      252
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 281,
+    "class": "plastic",
+    "score": 0.7238346338272095,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 282,
+    "class": "plastic",
+    "score": 0.695536732673645,
+    "num_frames": 10,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 286,
+    "class": "metal",
+    "score": 0.6711229085922241,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 301,
+    "class": "plastic",
+    "score": 0.6347014904022217,
+    "num_frames": 9,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 304,
+    "class": "metal",
+    "score": 0.7993677258491516,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      264,
+      265,
+      266,
+      267,
+      268
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 308,
+    "class": "plastic",
+    "score": 0.625449001789093,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      268,
+      269,
+      270
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 312,
+    "class": "plastic",
+    "score": 0.7273126244544983,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 313,
+    "class": "plastic",
+    "score": 0.7372432351112366,
+    "num_frames": 10,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 318,
+    "class": "plastic",
+    "score": 0.6393146514892578,
+    "num_frames": 7,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 319,
+    "class": "plastic",
+    "score": 0.6415410041809082,
+    "num_frames": 8,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 337,
+    "class": "plastic",
+    "score": 0.6409279704093933,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      288,
+      289,
+      290,
+      291,
+      292,
+      293
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 340,
+    "class": "plastic",
+    "score": 0.7886791825294495,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      292,
+      293,
+      294,
+      295,
+      296
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 347,
+    "class": "plastic",
+    "score": 0.7231504917144775,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      296,
+      297
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 348,
+    "class": "metal",
+    "score": 0.7264810800552368,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      296,
+      297,
+      298,
+      299,
+      300,
+      301
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 355,
+    "class": "plastic",
+    "score": 0.6466194987297058,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      312,
+      313,
+      314,
+      315
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 361,
+    "class": "plastic",
+    "score": 0.6203323602676392,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      316,
+      317,
+      318
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 368,
+    "class": "plastic",
+    "score": 0.6327792406082153,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      320,
+      321,
+      322,
+      323,
+      324
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 376,
+    "class": "plastic",
+    "score": 0.6281719207763672,
+    "num_frames": 7,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 383,
+    "class": "plastic",
+    "score": 0.688706636428833,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      324,
+      325
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 386,
+    "class": "plastic",
+    "score": 0.6252089738845825,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      324,
+      325,
+      326
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 387,
+    "class": "plastic",
+    "score": 0.7013185024261475,
+    "num_frames": 12,
+    "reasons": [
+      "frame_gap"
+    ],
+    "frames": [
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      324,
+      325,
+      326,
+      327
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 389,
+    "class": "plastic",
+    "score": 0.6307591199874878,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      324,
+      325,
+      326,
+      327
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 390,
+    "class": "metal",
+    "score": 0.7086763381958008,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      324,
+      325,
+      326
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 397,
+    "class": "plastic",
+    "score": 0.6409482359886169,
+    "num_frames": 7,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 404,
+    "class": "metal",
+    "score": 0.6489893198013306,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      336,
+      337,
+      338
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 405,
+    "class": "metal",
+    "score": 0.7840242385864258,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 414,
+    "class": "plastic",
+    "score": 0.6353448629379272,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      344,
+      345,
+      346,
+      347
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 423,
+    "class": "plastic",
+    "score": 0.6325002908706665,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      348,
+      349,
+      350,
+      351
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 438,
+    "class": "plastic",
+    "score": 0.6409809589385986,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      352,
+      353,
+      354,
+      355,
+      356
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 444,
+    "class": "plastic",
+    "score": 0.627376139163971,
+    "num_frames": 10,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 451,
+    "class": "plastic",
+    "score": 0.6875686645507812,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      364,
+      365
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 465,
+    "class": "metal",
+    "score": 0.814633309841156,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      372,
+      373,
+      374,
+      375,
+      376,
+      377
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 470,
+    "class": "plastic",
+    "score": 0.6351339221000671,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      376,
+      377,
+      378,
+      379,
+      380,
+      381
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 471,
+    "class": "plastic",
+    "score": 0.704980731010437,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      376,
+      377
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 478,
+    "class": "plastic",
+    "score": 0.6729186773300171,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      384,
+      385
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 482,
+    "class": "plastic",
+    "score": 0.6431963443756104,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      388,
+      389,
+      390,
+      391
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 485,
+    "class": "plastic",
+    "score": 0.6904820203781128,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      392
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 493,
+    "class": "metal",
+    "score": 0.6706045866012573,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      400,
+      401
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 494,
+    "class": "metal",
+    "score": 0.7331734895706177,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      400,
+      401
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 505,
+    "class": "plastic",
+    "score": 0.6465591788291931,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      404,
+      405,
+      406
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 507,
+    "class": "plastic",
+    "score": 0.6414953470230103,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      408
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 508,
+    "class": "plastic",
+    "score": 0.6450833082199097,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      408,
+      409,
+      410,
+      411
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 510,
+    "class": "metal",
+    "score": 0.7075095176696777,
+    "num_frames": 9,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 523,
+    "class": "plastic",
+    "score": 0.7214952707290649,
+    "num_frames": 7,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 534,
+    "class": "plastic",
+    "score": 0.7382383346557617,
+    "num_frames": 6,
+    "reasons": [
+      "frame_gap",
+      "loose_box"
+    ],
+    "frames": [
+      416,
+      417,
+      428,
+      429,
+      430,
+      431
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 548,
+    "class": "plastic",
+    "score": 0.6485661864280701,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      436,
+      437,
+      438
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 554,
+    "class": "plastic",
+    "score": 0.6399797797203064,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      436,
+      437,
+      438,
+      439,
+      440
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 556,
+    "class": "plastic",
+    "score": 0.7320544719696045,
+    "num_frames": 9,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 558,
+    "class": "metal",
+    "score": 0.7843690514564514,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      440,
+      441,
+      442
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 571,
+    "class": "plastic",
+    "score": 0.7003470659255981,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      464,
+      465
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 577,
+    "class": "metal",
+    "score": 0.6642071008682251,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      468,
+      469
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 581,
+    "class": "metal",
+    "score": 0.74468994140625,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      476,
+      477,
+      478,
+      479,
+      480,
+      481
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 585,
+    "class": "metal",
+    "score": 0.7234026789665222,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      480,
+      481,
+      482,
+      483
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 586,
+    "class": "plastic",
+    "score": 0.6780586242675781,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      490,
+      491
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 589,
+    "class": "plastic",
+    "score": 0.6794415712356567,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      484,
+      485
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 595,
+    "class": "metal",
+    "score": 0.6863341927528381,
+    "num_frames": 9,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 603,
+    "class": "plastic",
+    "score": 0.6383265256881714,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      504,
+      505
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 604,
+    "class": "plastic",
+    "score": 0.69598388671875,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 619,
+    "class": "plastic",
+    "score": 0.6493297815322876,
+    "num_frames": 8,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 630,
+    "class": "metal",
+    "score": 0.7177025675773621,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      520,
+      521,
+      522
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 648,
+    "class": "plastic",
+    "score": 0.6431463360786438,
+    "num_frames": 8,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      544,
+      545,
+      546,
+      547,
+      548,
+      549,
+      550,
+      551
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 652,
+    "class": "metal",
+    "score": 0.6678211092948914,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      556,
+      557,
+      558
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 653,
+    "class": "plastic",
+    "score": 0.63230299949646,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      560,
+      561,
+      562,
+      563,
+      564,
+      565
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 668,
+    "class": "plastic",
+    "score": 0.6497958898544312,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      576,
+      577,
+      578,
+      579,
+      580
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 685,
+    "class": "plastic",
+    "score": 0.6301368474960327,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      592,
+      593,
+      594
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 692,
+    "class": "plastic",
+    "score": 0.710466742515564,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      600,
+      601
+    ]
+  },
+  {
+    "video": "belt_01",
+    "track_id": 698,
+    "class": "metal",
+    "score": 0.6743309497833252,
+    "num_frames": 9,
+    "reasons": [
+      "large_box"
+    ],
+    "frames": [
+      668,
+      669,
+      670,
+      671,
+      672,
+      673,
+      674,
+      675,
+      676
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 1,
+    "class": "metal",
+    "score": 0.7149178981781006,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      0
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 3,
+    "class": "metal",
+    "score": 0.7413462996482849,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 4,
+    "class": "metal",
+    "score": 0.680819571018219,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      44
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 6,
+    "class": "plastic",
+    "score": 0.640011727809906,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      64,
+      65,
+      66,
+      67,
+      68
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 7,
+    "class": "plastic",
+    "score": 0.5841320753097534,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      64,
+      65
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 10,
+    "class": "plastic",
+    "score": 0.7187805771827698,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      68,
+      69
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 11,
+    "class": "plastic",
+    "score": 0.6042943000793457,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      72,
+      73,
+      74
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 12,
+    "class": "plastic",
+    "score": 0.6106861233711243,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      72,
+      73,
+      74,
+      75
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 13,
+    "class": "plastic",
+    "score": 0.6346933245658875,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      72,
+      73,
+      74
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 14,
+    "class": "plastic",
+    "score": 0.5986759662628174,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      72,
+      73,
+      74
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 15,
+    "class": "plastic",
+    "score": 0.5251744389533997,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      72,
+      73,
+      74,
+      75
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 18,
+    "class": "plastic",
+    "score": 0.6237455606460571,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      76,
+      77,
+      78,
+      79,
+      80
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 19,
+    "class": "metal",
+    "score": 0.6926023960113525,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "loose_box"
+    ],
+    "frames": [
+      80
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 20,
+    "class": "plastic",
+    "score": 0.5721213817596436,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      80,
+      81
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 21,
+    "class": "plastic",
+    "score": 0.6620540022850037,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      84
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 23,
+    "class": "plastic",
+    "score": 0.6966608762741089,
+    "num_frames": 12,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 24,
+    "class": "plastic",
+    "score": 0.6269383430480957,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      84,
+      85
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 25,
+    "class": "plastic",
+    "score": 0.6632548570632935,
+    "num_frames": 7,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 27,
+    "class": "plastic",
+    "score": 0.6192877292633057,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      88,
+      89,
+      90,
+      91,
+      92
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 29,
+    "class": "plastic",
+    "score": 0.5794538855552673,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      88,
+      89
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 30,
+    "class": "plastic",
+    "score": 0.5887362957000732,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      88,
+      89
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 31,
+    "class": "plastic",
+    "score": 0.6121923327445984,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      92,
+      93,
+      94
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 32,
+    "class": "plastic",
+    "score": 0.6324900388717651,
+    "num_frames": 6,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 34,
+    "class": "plastic",
+    "score": 0.7619965672492981,
+    "num_frames": 7,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 35,
+    "class": "plastic",
+    "score": 0.6007583141326904,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 36,
+    "class": "plastic",
+    "score": 0.5863926410675049,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      96,
+      97,
+      98
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 37,
+    "class": "plastic",
+    "score": 0.7202933430671692,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      100,
+      101
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 38,
+    "class": "plastic",
+    "score": 0.6654225587844849,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      100,
+      101
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 45,
+    "class": "plastic",
+    "score": 0.6235947608947754,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      104,
+      105,
+      106
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 46,
+    "class": "metal",
+    "score": 0.7096161842346191,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      104,
+      105,
+      106,
+      107
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 48,
+    "class": "plastic",
+    "score": 0.6108453273773193,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      108,
+      109,
+      110
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 49,
+    "class": "plastic",
+    "score": 0.6356507539749146,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      108,
+      109,
+      110,
+      111
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 50,
+    "class": "plastic",
+    "score": 0.5768750905990601,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      108,
+      109,
+      110
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 51,
+    "class": "plastic",
+    "score": 0.5949856042861938,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      108,
+      109
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 52,
+    "class": "plastic",
+    "score": 0.6150219440460205,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 54,
+    "class": "plastic",
+    "score": 0.5952059626579285,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 55,
+    "class": "plastic",
+    "score": 0.5947408676147461,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 56,
+    "class": "plastic",
+    "score": 0.5389299988746643,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 57,
+    "class": "plastic",
+    "score": 0.6380857229232788,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114,
+      115
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 59,
+    "class": "plastic",
+    "score": 0.5655335187911987,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 60,
+    "class": "plastic",
+    "score": 0.6159783601760864,
+    "num_frames": 6,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 61,
+    "class": "plastic",
+    "score": 0.6498837471008301,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114,
+      115,
+      116
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 63,
+    "class": "plastic",
+    "score": 0.6478245854377747,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      116,
+      117,
+      118,
+      119
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 64,
+    "class": "plastic",
+    "score": 0.5708664655685425,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      116,
+      117
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 65,
+    "class": "plastic",
+    "score": 0.501002311706543,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      116,
+      117,
+      118
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 66,
+    "class": "plastic",
+    "score": 0.5687344074249268,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      120,
+      121
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 67,
+    "class": "plastic",
+    "score": 0.6427158117294312,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      120,
+      121
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 69,
+    "class": "plastic",
+    "score": 0.57682204246521,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      120,
+      121,
+      122,
+      123,
+      124
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 70,
+    "class": "plastic",
+    "score": 0.6507901549339294,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      120,
+      121,
+      122
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 71,
+    "class": "plastic",
+    "score": 0.6809649467468262,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "loose_box"
+    ],
+    "frames": [
+      120,
+      121
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 73,
+    "class": "plastic",
+    "score": 0.6352071762084961,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      124,
+      125
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 74,
+    "class": "plastic",
+    "score": 0.6587435603141785,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      124,
+      125,
+      126,
+      127
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 75,
+    "class": "plastic",
+    "score": 0.5754173994064331,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      128,
+      129,
+      130
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 76,
+    "class": "plastic",
+    "score": 0.5852034091949463,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      128,
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 77,
+    "class": "metal",
+    "score": 0.7028142213821411,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      128,
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 78,
+    "class": "metal",
+    "score": 0.6463630199432373,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      128,
+      129,
+      130
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 79,
+    "class": "plastic",
+    "score": 0.6166650056838989,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      132,
+      133
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 80,
+    "class": "plastic",
+    "score": 0.6568770408630371,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      132,
+      133
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 81,
+    "class": "plastic",
+    "score": 0.63037109375,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      132,
+      133
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 82,
+    "class": "plastic",
+    "score": 0.6309980154037476,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      132,
+      133
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 84,
+    "class": "plastic",
+    "score": 0.6751298308372498,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      136,
+      137,
+      138,
+      139
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 85,
+    "class": "plastic",
+    "score": 0.6252075433731079,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      136,
+      137,
+      138,
+      139
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 86,
+    "class": "plastic",
+    "score": 0.578962504863739,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      136,
+      137,
+      138,
+      139
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 87,
+    "class": "plastic",
+    "score": 0.6277902722358704,
+    "num_frames": 6,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      136,
+      137,
+      138,
+      139,
+      140,
+      141
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 89,
+    "class": "plastic",
+    "score": 0.7327269911766052,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      136,
+      137
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 91,
+    "class": "plastic",
+    "score": 0.6963745355606079,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      140,
+      141
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 92,
+    "class": "plastic",
+    "score": 0.623307466506958,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      140,
+      141
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 93,
+    "class": "plastic",
+    "score": 0.6527367830276489,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      140
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 94,
+    "class": "plastic",
+    "score": 0.5024523735046387,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      140,
+      141
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 97,
+    "class": "metal",
+    "score": 0.7761013507843018,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      144,
+      145,
+      146,
+      147,
+      148
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 98,
+    "class": "plastic",
+    "score": 0.6247360110282898,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      144,
+      145,
+      146,
+      147
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 99,
+    "class": "plastic",
+    "score": 0.6602168083190918,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      144,
+      145
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 101,
+    "class": "plastic",
+    "score": 0.6019806265830994,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      148,
+      149,
+      150,
+      151
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 103,
+    "class": "plastic",
+    "score": 0.6189265251159668,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      148,
+      149,
+      150,
+      151,
+      152,
+      153
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 105,
+    "class": "plastic",
+    "score": 0.6970615983009338,
+    "num_frames": 8,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 106,
+    "class": "plastic",
+    "score": 0.6057783961296082,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      152,
+      153
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 107,
+    "class": "plastic",
+    "score": 0.6490758061408997,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      152,
+      153,
+      154,
+      155
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 108,
+    "class": "plastic",
+    "score": 0.5388070344924927,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      152,
+      153,
+      154,
+      155
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 111,
+    "class": "plastic",
+    "score": 0.6330994963645935,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      156,
+      157,
+      158,
+      159,
+      160
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 112,
+    "class": "metal",
+    "score": 0.7090263962745667,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      156,
+      157
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 113,
+    "class": "plastic",
+    "score": 0.5960830450057983,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      156,
+      157,
+      158,
+      159,
+      160
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 115,
+    "class": "plastic",
+    "score": 0.6021542549133301,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      156,
+      157,
+      158,
+      159,
+      160
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 116,
+    "class": "plastic",
+    "score": 0.553173303604126,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      156,
+      157,
+      158,
+      159
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 118,
+    "class": "plastic",
+    "score": 0.5880662798881531,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      160,
+      161,
+      162,
+      163
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 119,
+    "class": "plastic",
+    "score": 0.6506695747375488,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      160,
+      161,
+      162,
+      163,
+      164
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 120,
+    "class": "plastic",
+    "score": 0.5649561882019043,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      160,
+      161,
+      162,
+      163
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 121,
+    "class": "plastic",
+    "score": 0.6522217988967896,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      160,
+      161,
+      162
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 122,
+    "class": "plastic",
+    "score": 0.6204786896705627,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      164,
+      165
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 124,
+    "class": "plastic",
+    "score": 0.6437746286392212,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      164,
+      165,
+      166
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 125,
+    "class": "plastic",
+    "score": 0.619175910949707,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      164,
+      165
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 126,
+    "class": "plastic",
+    "score": 0.6460059285163879,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      164,
+      165,
+      166
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 128,
+    "class": "plastic",
+    "score": 0.6186186075210571,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      164,
+      165
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 129,
+    "class": "plastic",
+    "score": 0.6372209787368774,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      168,
+      169,
+      170
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 131,
+    "class": "plastic",
+    "score": 0.6407493948936462,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      172,
+      173,
+      174,
+      175
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 132,
+    "class": "plastic",
+    "score": 0.5706484913825989,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      172,
+      173,
+      174
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 135,
+    "class": "plastic",
+    "score": 0.5772386789321899,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      176,
+      177,
+      178
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 136,
+    "class": "plastic",
+    "score": 0.6635787487030029,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      180,
+      181,
+      182,
+      183,
+      184
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 137,
+    "class": "plastic",
+    "score": 0.5962938070297241,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      180,
+      181,
+      182,
+      183,
+      184
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 138,
+    "class": "plastic",
+    "score": 0.6153323650360107,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      184,
+      185,
+      186,
+      187,
+      188
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 139,
+    "class": "plastic",
+    "score": 0.6067056655883789,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      184,
+      185,
+      186,
+      187
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 142,
+    "class": "plastic",
+    "score": 0.6636815667152405,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      188,
+      189,
+      190,
+      191,
+      192
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 143,
+    "class": "plastic",
+    "score": 0.625483512878418,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      188,
+      189,
+      190
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 144,
+    "class": "metal",
+    "score": 0.687423586845398,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      188,
+      189
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 147,
+    "class": "plastic",
+    "score": 0.5522792935371399,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      188,
+      189,
+      190,
+      191
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 152,
+    "class": "plastic",
+    "score": 0.6357015371322632,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      192,
+      193,
+      194,
+      195,
+      196
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 156,
+    "class": "plastic",
+    "score": 0.7395132780075073,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      196,
+      197
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 160,
+    "class": "plastic",
+    "score": 0.6362559199333191,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      196,
+      197,
+      198,
+      199
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 162,
+    "class": "plastic",
+    "score": 0.6688896417617798,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      196,
+      197,
+      198,
+      199,
+      200
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 164,
+    "class": "plastic",
+    "score": 0.5727618932723999,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      200,
+      201,
+      202,
+      203
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 165,
+    "class": "plastic",
+    "score": 0.6288347244262695,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      200,
+      201,
+      202
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 171,
+    "class": "plastic",
+    "score": 0.6078624725341797,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      212,
+      213,
+      214
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 172,
+    "class": "plastic",
+    "score": 0.5933618545532227,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      212,
+      213,
+      214,
+      215,
+      216
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 174,
+    "class": "plastic",
+    "score": 0.5994384288787842,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      212,
+      213,
+      214
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 175,
+    "class": "plastic",
+    "score": 0.5527797341346741,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      212,
+      213,
+      214
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 176,
+    "class": "plastic",
+    "score": 0.5150495767593384,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      212,
+      213,
+      214,
+      215
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 178,
+    "class": "plastic",
+    "score": 0.5913640260696411,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      216,
+      217,
+      218
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 179,
+    "class": "plastic",
+    "score": 0.6130797266960144,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      216,
+      217,
+      218,
+      219
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 180,
+    "class": "plastic",
+    "score": 0.5832557082176208,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      220
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 181,
+    "class": "plastic",
+    "score": 0.5900624990463257,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      220,
+      221
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 183,
+    "class": "plastic",
+    "score": 0.6945054531097412,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      224,
+      225,
+      226,
+      227
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 187,
+    "class": "plastic",
+    "score": 0.5855244398117065,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      224,
+      225,
+      226
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 190,
+    "class": "plastic",
+    "score": 0.6847735643386841,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      228,
+      229
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 192,
+    "class": "plastic",
+    "score": 0.6976050734519958,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      232,
+      233,
+      234,
+      235
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 195,
+    "class": "plastic",
+    "score": 0.6382732391357422,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      236,
+      237,
+      238
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 196,
+    "class": "plastic",
+    "score": 0.5977301597595215,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 199,
+    "class": "plastic",
+    "score": 0.720558762550354,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      240,
+      241
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 200,
+    "class": "plastic",
+    "score": 0.6682154536247253,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      240,
+      241
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 206,
+    "class": "metal",
+    "score": 0.7568656802177429,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "loose_box"
+    ],
+    "frames": [
+      240,
+      241
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 207,
+    "class": "plastic",
+    "score": 0.5627179145812988,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      240,
+      241
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 208,
+    "class": "plastic",
+    "score": 0.6233587265014648,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      240,
+      241
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 211,
+    "class": "plastic",
+    "score": 0.5270839929580688,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      244,
+      245,
+      246
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 212,
+    "class": "plastic",
+    "score": 0.6219814419746399,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      244,
+      245
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 216,
+    "class": "plastic",
+    "score": 0.6359392404556274,
+    "num_frames": 9,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 219,
+    "class": "plastic",
+    "score": 0.6966618895530701,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      260,
+      261
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 220,
+    "class": "plastic",
+    "score": 0.6250346899032593,
+    "num_frames": 7,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 221,
+    "class": "plastic",
+    "score": 0.6153818368911743,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      260,
+      261,
+      262,
+      263
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 222,
+    "class": "plastic",
+    "score": 0.5631322860717773,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      260,
+      261,
+      262,
+      263
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 224,
+    "class": "metal",
+    "score": 0.7108523845672607,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      260,
+      261,
+      262,
+      263,
+      264
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 226,
+    "class": "plastic",
+    "score": 0.6817269325256348,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      264,
+      265
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 227,
+    "class": "plastic",
+    "score": 0.6850576400756836,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      264
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 229,
+    "class": "plastic",
+    "score": 0.5910256505012512,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      268,
+      269,
+      270
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 230,
+    "class": "plastic",
+    "score": 0.6965307593345642,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      272,
+      273,
+      274
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 232,
+    "class": "plastic",
+    "score": 0.5875844955444336,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      272,
+      273
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 236,
+    "class": "plastic",
+    "score": 0.6340392231941223,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      276,
+      277,
+      278,
+      279
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 238,
+    "class": "metal",
+    "score": 0.722983717918396,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      276
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 241,
+    "class": "plastic",
+    "score": 0.6328519582748413,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      284,
+      285,
+      286
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 242,
+    "class": "plastic",
+    "score": 0.5464343428611755,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      284
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 246,
+    "class": "plastic",
+    "score": 0.6607308387756348,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      284,
+      285
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 247,
+    "class": "plastic",
+    "score": 0.5403565168380737,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      284,
+      285
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 248,
+    "class": "plastic",
+    "score": 0.5825318098068237,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      284,
+      285,
+      286,
+      287,
+      288
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 251,
+    "class": "plastic",
+    "score": 0.741689920425415,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      288,
+      289
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 252,
+    "class": "plastic",
+    "score": 0.6516767144203186,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      288,
+      289,
+      290,
+      291,
+      292
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 254,
+    "class": "plastic",
+    "score": 0.6197690367698669,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      292,
+      293
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 256,
+    "class": "plastic",
+    "score": 0.6249911785125732,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      292,
+      293,
+      294
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 257,
+    "class": "plastic",
+    "score": 0.5921446681022644,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      292,
+      293,
+      294
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 258,
+    "class": "plastic",
+    "score": 0.5831030607223511,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      292,
+      293
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 259,
+    "class": "plastic",
+    "score": 0.6545583009719849,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      292,
+      293,
+      294
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 261,
+    "class": "plastic",
+    "score": 0.7035737037658691,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      296
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 262,
+    "class": "plastic",
+    "score": 0.627000093460083,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      296,
+      297
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 263,
+    "class": "plastic",
+    "score": 0.6081480979919434,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      296,
+      297
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 264,
+    "class": "plastic",
+    "score": 0.6408157348632812,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      300,
+      301,
+      302
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 266,
+    "class": "plastic",
+    "score": 0.5590643286705017,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      300,
+      301,
+      302
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 267,
+    "class": "metal",
+    "score": 0.6361991763114929,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      300,
+      301,
+      302
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 268,
+    "class": "plastic",
+    "score": 0.6535444259643555,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      304,
+      305
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 269,
+    "class": "plastic",
+    "score": 0.6050853729248047,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      304,
+      305,
+      306
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 277,
+    "class": "plastic",
+    "score": 0.7420625686645508,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      308,
+      309,
+      310,
+      311
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 279,
+    "class": "plastic",
+    "score": 0.5285500288009644,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      312,
+      313,
+      314,
+      315
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 280,
+    "class": "plastic",
+    "score": 0.6159433126449585,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      312,
+      313,
+      314
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 283,
+    "class": "plastic",
+    "score": 0.6305658221244812,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      316,
+      317
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 284,
+    "class": "plastic",
+    "score": 0.6453399658203125,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      316,
+      317,
+      318,
+      319
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 286,
+    "class": "metal",
+    "score": 0.6921064257621765,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      316,
+      317
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 288,
+    "class": "plastic",
+    "score": 0.6286630034446716,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      316,
+      317,
+      318,
+      319
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 291,
+    "class": "plastic",
+    "score": 0.6198260188102722,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      320,
+      321,
+      322,
+      323
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 292,
+    "class": "plastic",
+    "score": 0.635304868221283,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      320,
+      321,
+      322
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 293,
+    "class": "plastic",
+    "score": 0.708455502986908,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      320,
+      321
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 295,
+    "class": "metal",
+    "score": 0.6560647487640381,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      320,
+      321,
+      322
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 296,
+    "class": "plastic",
+    "score": 0.6238234639167786,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      320,
+      321,
+      322,
+      323,
+      324
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 297,
+    "class": "plastic",
+    "score": 0.6403627395629883,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      320,
+      321,
+      322,
+      323
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 299,
+    "class": "plastic",
+    "score": 0.7955762147903442,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      324
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 300,
+    "class": "plastic",
+    "score": 0.6075191497802734,
+    "num_frames": 8,
+    "reasons": [
+      "low_score",
+      "frame_gap",
+      "loose_box"
+    ],
+    "frames": [
+      312,
+      313,
+      314,
+      315,
+      324,
+      325,
+      326,
+      327
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 301,
+    "class": "plastic",
+    "score": 0.49419981241226196,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      324,
+      325
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 302,
+    "class": "plastic",
+    "score": 0.6725183725357056,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      324,
+      325,
+      326,
+      327
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 303,
+    "class": "plastic",
+    "score": 0.6439934968948364,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      324,
+      325,
+      326,
+      327
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 304,
+    "class": "plastic",
+    "score": 0.6621878147125244,
+    "num_frames": 8,
+    "reasons": [
+      "frame_gap",
+      "loose_box"
+    ],
+    "frames": [
+      312,
+      313,
+      314,
+      315,
+      324,
+      325,
+      326,
+      327
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 306,
+    "class": "plastic",
+    "score": 0.6648719310760498,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      328,
+      329,
+      330,
+      331,
+      332
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 307,
+    "class": "plastic",
+    "score": 0.6256325840950012,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      328,
+      329,
+      330,
+      331
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 308,
+    "class": "plastic",
+    "score": 0.6361247897148132,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      328,
+      329
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 309,
+    "class": "plastic",
+    "score": 0.6185194253921509,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      328,
+      329,
+      330,
+      331
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 310,
+    "class": "plastic",
+    "score": 0.6368651986122131,
+    "num_frames": 9,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 311,
+    "class": "metal",
+    "score": 0.7058969140052795,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      328,
+      329
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 314,
+    "class": "plastic",
+    "score": 0.6712124347686768,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      332,
+      333,
+      334
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 315,
+    "class": "plastic",
+    "score": 0.5745073556900024,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      332,
+      333
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 321,
+    "class": "plastic",
+    "score": 0.6433643102645874,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      336,
+      337,
+      338,
+      339
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 322,
+    "class": "plastic",
+    "score": 0.46524837613105774,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      336
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 323,
+    "class": "plastic",
+    "score": 0.5481089353561401,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      336,
+      337
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 325,
+    "class": "plastic",
+    "score": 0.5576038956642151,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      344,
+      345,
+      346
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 326,
+    "class": "plastic",
+    "score": 0.590840756893158,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      344,
+      345,
+      346,
+      347
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 327,
+    "class": "plastic",
+    "score": 0.6278988122940063,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      344,
+      345,
+      346,
+      347,
+      348,
+      349
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 328,
+    "class": "plastic",
+    "score": 0.6664736866950989,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      344,
+      345
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 331,
+    "class": "plastic",
+    "score": 0.6489245295524597,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      348,
+      349,
+      350,
+      351,
+      352
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 333,
+    "class": "plastic",
+    "score": 0.563281774520874,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      348,
+      349
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 334,
+    "class": "plastic",
+    "score": 0.6367920637130737,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      352,
+      353,
+      354,
+      355
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 335,
+    "class": "plastic",
+    "score": 0.631959080696106,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      356,
+      357
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 337,
+    "class": "plastic",
+    "score": 0.6622068285942078,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      356,
+      357,
+      358,
+      359,
+      360
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 338,
+    "class": "plastic",
+    "score": 0.6616005897521973,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      356
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 339,
+    "class": "plastic",
+    "score": 0.6296982765197754,
+    "num_frames": 7,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 340,
+    "class": "plastic",
+    "score": 0.638248860836029,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      360,
+      361,
+      362,
+      363
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 341,
+    "class": "plastic",
+    "score": 0.64798903465271,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      364,
+      365,
+      366,
+      367,
+      368
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 343,
+    "class": "plastic",
+    "score": 0.6324389576911926,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      364,
+      365,
+      366,
+      367,
+      368
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 344,
+    "class": "plastic",
+    "score": 0.6143587827682495,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      364,
+      365,
+      366,
+      367
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 346,
+    "class": "plastic",
+    "score": 0.5770703554153442,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      364,
+      365,
+      366,
+      367
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 347,
+    "class": "plastic",
+    "score": 0.5374009609222412,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      364,
+      365
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 348,
+    "class": "plastic",
+    "score": 0.6432009935379028,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      364,
+      365,
+      366,
+      367
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 350,
+    "class": "metal",
+    "score": 0.7482017278671265,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      364,
+      365,
+      366
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 351,
+    "class": "plastic",
+    "score": 0.5916203260421753,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      364,
+      365
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 352,
+    "class": "plastic",
+    "score": 0.6173036098480225,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      368,
+      369,
+      370
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 353,
+    "class": "plastic",
+    "score": 0.7116639614105225,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      372,
+      373,
+      374,
+      375,
+      376,
+      377
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 354,
+    "class": "plastic",
+    "score": 0.5990983247756958,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      372,
+      373,
+      374,
+      375
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 357,
+    "class": "plastic",
+    "score": 0.5152557492256165,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      376,
+      377
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 359,
+    "class": "plastic",
+    "score": 0.607803463935852,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      376,
+      377,
+      378
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 361,
+    "class": "plastic",
+    "score": 0.6030357480049133,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      376,
+      377,
+      378,
+      379
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 364,
+    "class": "plastic",
+    "score": 0.6034613847732544,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      376,
+      377,
+      378,
+      379,
+      380,
+      381
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 365,
+    "class": "plastic",
+    "score": 0.6442646980285645,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      380,
+      381,
+      382,
+      383
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 366,
+    "class": "plastic",
+    "score": 0.570319652557373,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      380,
+      381,
+      382
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 367,
+    "class": "plastic",
+    "score": 0.6302590370178223,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      380,
+      381,
+      382,
+      383,
+      384
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 370,
+    "class": "plastic",
+    "score": 0.6254843473434448,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      384,
+      385,
+      386
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 372,
+    "class": "plastic",
+    "score": 0.6849125623703003,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      384,
+      385,
+      386,
+      387,
+      388
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 374,
+    "class": "plastic",
+    "score": 0.5144960284233093,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      388,
+      389
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 376,
+    "class": "plastic",
+    "score": 0.6409986019134521,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      392,
+      393,
+      394,
+      395
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 377,
+    "class": "plastic",
+    "score": 0.623752772808075,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      392
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 378,
+    "class": "plastic",
+    "score": 0.7246449589729309,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      396,
+      397
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 381,
+    "class": "plastic",
+    "score": 0.5926767587661743,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      396,
+      397
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 382,
+    "class": "plastic",
+    "score": 0.6426730155944824,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      396,
+      397,
+      398,
+      399
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 384,
+    "class": "plastic",
+    "score": 0.6710942983627319,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      396,
+      397,
+      398,
+      399,
+      400
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 385,
+    "class": "plastic",
+    "score": 0.6262499094009399,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      396,
+      397,
+      398,
+      399,
+      400
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 387,
+    "class": "plastic",
+    "score": 0.6401160955429077,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      400,
+      401,
+      402,
+      403
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 388,
+    "class": "plastic",
+    "score": 0.6687837839126587,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      400
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 389,
+    "class": "plastic",
+    "score": 0.6051658391952515,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      400,
+      401
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 392,
+    "class": "plastic",
+    "score": 0.5646510124206543,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      404,
+      405,
+      406
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 394,
+    "class": "plastic",
+    "score": 0.6431505680084229,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      404,
+      405,
+      406
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 395,
+    "class": "plastic",
+    "score": 0.6489849090576172,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      412,
+      413,
+      414,
+      415
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 397,
+    "class": "plastic",
+    "score": 0.6128803491592407,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      416,
+      417,
+      418,
+      419
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 398,
+    "class": "plastic",
+    "score": 0.6384398937225342,
+    "num_frames": 8,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 399,
+    "class": "plastic",
+    "score": 0.5350168347358704,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      420
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 400,
+    "class": "plastic",
+    "score": 0.6716704368591309,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      420,
+      421,
+      422,
+      423,
+      424
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 402,
+    "class": "plastic",
+    "score": 0.6351546049118042,
+    "num_frames": 6,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      420,
+      421,
+      422,
+      423,
+      424,
+      425
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 403,
+    "class": "plastic",
+    "score": 0.6268932819366455,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      420,
+      421,
+      422,
+      423
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 404,
+    "class": "plastic",
+    "score": 0.5992027521133423,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      420,
+      421
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 408,
+    "class": "plastic",
+    "score": 0.6904321908950806,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      428,
+      429
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 409,
+    "class": "plastic",
+    "score": 0.6737459897994995,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      432,
+      433,
+      434
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 410,
+    "class": "plastic",
+    "score": 0.6792179942131042,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      432,
+      433,
+      434
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 411,
+    "class": "plastic",
+    "score": 0.6381028890609741,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      432,
+      433,
+      434
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 412,
+    "class": "plastic",
+    "score": 0.7035729289054871,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      432,
+      433
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 413,
+    "class": "plastic",
+    "score": 0.6876640319824219,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      436,
+      437,
+      438,
+      439,
+      440
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 414,
+    "class": "plastic",
+    "score": 0.6073073148727417,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      436,
+      437,
+      438,
+      439,
+      440
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 415,
+    "class": "plastic",
+    "score": 0.7424945831298828,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      440,
+      441
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 418,
+    "class": "plastic",
+    "score": 0.6043949127197266,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      440,
+      441
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 419,
+    "class": "plastic",
+    "score": 0.6764018535614014,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      440,
+      441
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 420,
+    "class": "plastic",
+    "score": 0.6198742389678955,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      444,
+      445,
+      446
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 421,
+    "class": "plastic",
+    "score": 0.662243127822876,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      448,
+      449
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 422,
+    "class": "plastic",
+    "score": 0.6377049088478088,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      448,
+      449
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 424,
+    "class": "plastic",
+    "score": 0.6207083463668823,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      452,
+      453,
+      454
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 425,
+    "class": "plastic",
+    "score": 0.6867223381996155,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      452,
+      453,
+      454
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 428,
+    "class": "plastic",
+    "score": 0.6198806762695312,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      452,
+      453
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 431,
+    "class": "metal",
+    "score": 0.688684344291687,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      456,
+      457,
+      458
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 434,
+    "class": "plastic",
+    "score": 0.6235669851303101,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      460,
+      461,
+      462
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 436,
+    "class": "plastic",
+    "score": 0.5929856300354004,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      464,
+      465,
+      466
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 437,
+    "class": "plastic",
+    "score": 0.6315078735351562,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      468,
+      469,
+      470,
+      471,
+      472,
+      473
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 440,
+    "class": "plastic",
+    "score": 0.5729140639305115,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      472,
+      473,
+      474,
+      475,
+      476
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 441,
+    "class": "plastic",
+    "score": 0.6157647967338562,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      472,
+      473
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 442,
+    "class": "metal",
+    "score": 0.7638486623764038,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "loose_box"
+    ],
+    "frames": [
+      472,
+      473
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 444,
+    "class": "plastic",
+    "score": 0.5318846702575684,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      472,
+      473,
+      474,
+      475
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 447,
+    "class": "metal",
+    "score": 0.7975103855133057,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      472,
+      473,
+      474
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 449,
+    "class": "plastic",
+    "score": 0.5721495151519775,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      476,
+      477,
+      478
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 450,
+    "class": "plastic",
+    "score": 0.6416735053062439,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      480,
+      481,
+      482,
+      483,
+      484
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 451,
+    "class": "plastic",
+    "score": 0.5781926512718201,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      480,
+      481,
+      482,
+      483,
+      484
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 452,
+    "class": "plastic",
+    "score": 0.6585787534713745,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      480,
+      481,
+      482
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 453,
+    "class": "metal",
+    "score": 0.6837913393974304,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      480,
+      481
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 455,
+    "class": "plastic",
+    "score": 0.6601352691650391,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      484,
+      485
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 456,
+    "class": "plastic",
+    "score": 0.5944189429283142,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      484,
+      485,
+      486,
+      487
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 457,
+    "class": "plastic",
+    "score": 0.628077507019043,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      484,
+      485
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 458,
+    "class": "plastic",
+    "score": 0.686585545539856,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      484,
+      485,
+      486,
+      487,
+      488,
+      489
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 460,
+    "class": "plastic",
+    "score": 0.6112273931503296,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      484,
+      485,
+      486
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 463,
+    "class": "plastic",
+    "score": 0.5607818365097046,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      488,
+      489,
+      490
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 464,
+    "class": "plastic",
+    "score": 0.6195113658905029,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      488,
+      489,
+      490
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 467,
+    "class": "plastic",
+    "score": 0.6074031591415405,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      492,
+      493,
+      494,
+      495
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 469,
+    "class": "metal",
+    "score": 0.6820606589317322,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      492,
+      493,
+      494
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 470,
+    "class": "plastic",
+    "score": 0.6133770942687988,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      492,
+      493,
+      494
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 471,
+    "class": "plastic",
+    "score": 0.5563428997993469,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      496,
+      497,
+      498,
+      499,
+      500
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 472,
+    "class": "plastic",
+    "score": 0.6356903314590454,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      496,
+      497,
+      498,
+      499,
+      500
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 473,
+    "class": "plastic",
+    "score": 0.5852231383323669,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      496,
+      497,
+      498,
+      499,
+      500
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 476,
+    "class": "plastic",
+    "score": 0.6115533113479614,
+    "num_frames": 7,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 478,
+    "class": "plastic",
+    "score": 0.7305711507797241,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      504
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 481,
+    "class": "plastic",
+    "score": 0.5499920845031738,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      504,
+      505,
+      506
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 484,
+    "class": "plastic",
+    "score": 0.5287808179855347,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      508,
+      509
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 485,
+    "class": "plastic",
+    "score": 0.7340618371963501,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      508,
+      509
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 486,
+    "class": "metal",
+    "score": 0.7062758207321167,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "loose_box"
+    ],
+    "frames": [
+      508,
+      509
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 487,
+    "class": "plastic",
+    "score": 0.6115573644638062,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      508,
+      509,
+      510,
+      511
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 488,
+    "class": "plastic",
+    "score": 0.6025516390800476,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      512,
+      513
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 489,
+    "class": "plastic",
+    "score": 0.6529483795166016,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      512,
+      513,
+      514,
+      515
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 490,
+    "class": "plastic",
+    "score": 0.5213785171508789,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      512
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 491,
+    "class": "plastic",
+    "score": 0.6314991116523743,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      512,
+      513,
+      514,
+      515,
+      516
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 493,
+    "class": "plastic",
+    "score": 0.47721028327941895,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      512
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 494,
+    "class": "plastic",
+    "score": 0.8182021379470825,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      516,
+      517
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 495,
+    "class": "plastic",
+    "score": 0.738526463508606,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      516,
+      517,
+      518,
+      519
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 496,
+    "class": "plastic",
+    "score": 0.5298150777816772,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      516,
+      517
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 497,
+    "class": "plastic",
+    "score": 0.590251088142395,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      516,
+      517,
+      518
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 498,
+    "class": "plastic",
+    "score": 0.7046249508857727,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      516,
+      517,
+      518,
+      519,
+      520
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 500,
+    "class": "plastic",
+    "score": 0.6426376104354858,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      532,
+      533,
+      534,
+      535
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 505,
+    "class": "plastic",
+    "score": 0.6330809593200684,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      536
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 506,
+    "class": "plastic",
+    "score": 0.6137944459915161,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      536,
+      537
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 509,
+    "class": "plastic",
+    "score": 0.6331470012664795,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      536,
+      537
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 510,
+    "class": "metal",
+    "score": 0.6770884990692139,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      536,
+      537,
+      538,
+      539,
+      540,
+      541
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 514,
+    "class": "plastic",
+    "score": 0.6499778032302856,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      552,
+      553,
+      554
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 517,
+    "class": "plastic",
+    "score": 0.5939455032348633,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      552,
+      553,
+      554
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 520,
+    "class": "plastic",
+    "score": 0.6422930955886841,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      552,
+      553,
+      554,
+      555,
+      556
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 522,
+    "class": "plastic",
+    "score": 0.6096723079681396,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      556,
+      557,
+      558,
+      559
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 524,
+    "class": "plastic",
+    "score": 0.5862025022506714,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      560,
+      561,
+      562,
+      563,
+      564
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 525,
+    "class": "plastic",
+    "score": 0.6635873317718506,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      564,
+      565
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 527,
+    "class": "plastic",
+    "score": 0.5503481030464172,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      568,
+      569
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 528,
+    "class": "plastic",
+    "score": 0.5790486335754395,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      568
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 529,
+    "class": "plastic",
+    "score": 0.6230176687240601,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "frame_gap",
+      "loose_box"
+    ],
+    "frames": [
+      523,
+      524,
+      568,
+      569,
+      570
+    ]
+  },
+  {
+    "video": "belt_02",
+    "track_id": 530,
+    "class": "plastic",
+    "score": 0.6299840807914734,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      568,
+      569,
+      570
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 1,
+    "class": "plastic",
+    "score": 0.7245060205459595,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      0
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 3,
+    "class": "plastic",
+    "score": 0.6915608048439026,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      4,
+      5
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 6,
+    "class": "plastic",
+    "score": 0.6990938186645508,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 16,
+    "class": "plastic",
+    "score": 0.6512373685836792,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      24,
+      25,
+      26
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 17,
+    "class": "plastic",
+    "score": 0.6846932172775269,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      28,
+      29,
+      30,
+      31
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 21,
+    "class": "metal",
+    "score": 0.7484737634658813,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 22,
+    "class": "plastic",
+    "score": 0.6407519578933716,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      32,
+      33
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 24,
+    "class": "plastic",
+    "score": 0.5595457553863525,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 26,
+    "class": "plastic",
+    "score": 0.6849873661994934,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      36,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 28,
+    "class": "plastic",
+    "score": 0.6948659420013428,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      40,
+      41
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 29,
+    "class": "metal",
+    "score": 0.8181596994400024,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      44,
+      45
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 30,
+    "class": "metal",
+    "score": 0.6478238105773926,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      44,
+      45
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 33,
+    "class": "metal",
+    "score": 0.7091498970985413,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      48
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 34,
+    "class": "metal",
+    "score": 0.7420190572738647,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      52,
+      53,
+      54,
+      55
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 38,
+    "class": "metal",
+    "score": 0.7765783071517944,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 41,
+    "class": "metal",
+    "score": 0.64903324842453,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      64,
+      65,
+      66
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 42,
+    "class": "metal",
+    "score": 0.7554000616073608,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      68,
+      69
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 43,
+    "class": "plastic",
+    "score": 0.6334621906280518,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      68
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 46,
+    "class": "metal",
+    "score": 0.6381803750991821,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      76
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 48,
+    "class": "plastic",
+    "score": 0.43068382143974304,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      84
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 53,
+    "class": "plastic",
+    "score": 0.6763026714324951,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      92,
+      93
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 54,
+    "class": "metal",
+    "score": 0.6547064781188965,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      92,
+      93,
+      94
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 55,
+    "class": "metal",
+    "score": 0.6940509676933289,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      92,
+      93,
+      94
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 56,
+    "class": "metal",
+    "score": 0.5939427614212036,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      96
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 61,
+    "class": "metal",
+    "score": 0.7538013458251953,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      104,
+      105,
+      106,
+      107,
+      108
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 63,
+    "class": "metal",
+    "score": 0.7279360294342041,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      104
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 64,
+    "class": "plastic",
+    "score": 0.6394405364990234,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      108,
+      109
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 65,
+    "class": "metal",
+    "score": 0.7419512867927551,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      108,
+      109
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 66,
+    "class": "plastic",
+    "score": 0.625849187374115,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113,
+      114,
+      115
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 67,
+    "class": "metal",
+    "score": 0.6507591009140015,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      112,
+      113
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 68,
+    "class": "plastic",
+    "score": 0.6437560319900513,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      112,
+      113
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 69,
+    "class": "plastic",
+    "score": 0.7348030805587769,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      116,
+      117
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 71,
+    "class": "metal",
+    "score": 0.6781517267227173,
+    "num_frames": 9,
+    "reasons": [
+      "frame_gap",
+      "loose_box"
+    ],
+    "frames": [
+      104,
+      105,
+      106,
+      107,
+      108,
+      116,
+      117,
+      118,
+      119
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 72,
+    "class": "plastic",
+    "score": 0.6778364777565002,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      120,
+      121
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 73,
+    "class": "metal",
+    "score": 0.7228759527206421,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      120,
+      121
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 74,
+    "class": "plastic",
+    "score": 0.6399958729743958,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      124
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 76,
+    "class": "plastic",
+    "score": 0.5423874855041504,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      124,
+      125,
+      126,
+      127,
+      128
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 77,
+    "class": "plastic",
+    "score": 0.6398773193359375,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      128,
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 78,
+    "class": "plastic",
+    "score": 0.6378821730613708,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      128,
+      129,
+      130
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 80,
+    "class": "metal",
+    "score": 0.798126220703125,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      128,
+      129,
+      130,
+      131,
+      132
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 81,
+    "class": "plastic",
+    "score": 0.7128665447235107,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      132,
+      133,
+      134
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 82,
+    "class": "plastic",
+    "score": 0.6926693320274353,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      132,
+      133
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 85,
+    "class": "plastic",
+    "score": 0.5985317826271057,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      144,
+      145,
+      146,
+      147
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 90,
+    "class": "plastic",
+    "score": 0.6745732426643372,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      152
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 94,
+    "class": "plastic",
+    "score": 0.6330091953277588,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      160
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 96,
+    "class": "plastic",
+    "score": 0.7462606430053711,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      164,
+      165,
+      166,
+      167,
+      168
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 97,
+    "class": "plastic",
+    "score": 0.557110071182251,
+    "num_frames": 7,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 98,
+    "class": "metal",
+    "score": 0.7353594303131104,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      168,
+      169,
+      170
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 103,
+    "class": "metal",
+    "score": 0.6353436708450317,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      184,
+      185,
+      186
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 104,
+    "class": "plastic",
+    "score": 0.7439537644386292,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      184,
+      185
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 105,
+    "class": "plastic",
+    "score": 0.6851494908332825,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      188,
+      189
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 106,
+    "class": "metal",
+    "score": 0.7912129759788513,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "loose_box"
+    ],
+    "frames": [
+      188,
+      189
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 108,
+    "class": "metal",
+    "score": 0.6779011487960815,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      192,
+      193
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 109,
+    "class": "metal",
+    "score": 0.6851300001144409,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      192,
+      193
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 111,
+    "class": "plastic",
+    "score": 0.7232486605644226,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      196,
+      197
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 112,
+    "class": "metal",
+    "score": 0.7161954641342163,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      200,
+      201
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 114,
+    "class": "plastic",
+    "score": 0.36095255613327026,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      204
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 117,
+    "class": "plastic",
+    "score": 0.5385103225708008,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      216,
+      217,
+      218
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 121,
+    "class": "metal",
+    "score": 0.6640880703926086,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      224,
+      225
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 122,
+    "class": "metal",
+    "score": 0.7622489929199219,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      224,
+      225,
+      226,
+      227
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 130,
+    "class": "plastic",
+    "score": 0.7032744884490967,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      244,
+      245
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 132,
+    "class": "metal",
+    "score": 0.6751729249954224,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      244,
+      245,
+      246
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 136,
+    "class": "metal",
+    "score": 0.6616208553314209,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      256
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 138,
+    "class": "plastic",
+    "score": 0.7167487144470215,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      260,
+      261
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 140,
+    "class": "metal",
+    "score": 0.7267138957977295,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      260,
+      261
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 141,
+    "class": "metal",
+    "score": 0.6249394416809082,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      260,
+      261,
+      262,
+      263
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 143,
+    "class": "plastic",
+    "score": 0.6105290055274963,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      268,
+      269,
+      270,
+      271
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 144,
+    "class": "metal",
+    "score": 0.6337414979934692,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      272,
+      273,
+      274,
+      275,
+      276
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 146,
+    "class": "metal",
+    "score": 0.735674262046814,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      276,
+      277,
+      278,
+      279,
+      280
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 147,
+    "class": "plastic",
+    "score": 0.7450624704360962,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      284,
+      285
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 148,
+    "class": "plastic",
+    "score": 0.6319184899330139,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      288,
+      289
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 149,
+    "class": "plastic",
+    "score": 0.6190592050552368,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      288,
+      289
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 151,
+    "class": "metal",
+    "score": 0.6445109844207764,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      288,
+      289,
+      290,
+      291
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 152,
+    "class": "metal",
+    "score": 0.6207472681999207,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      292,
+      293
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 154,
+    "class": "metal",
+    "score": 0.644765317440033,
+    "num_frames": 6,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      300,
+      301,
+      302,
+      303,
+      304,
+      305
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 155,
+    "class": "metal",
+    "score": 0.7119100689888,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      300,
+      301
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 156,
+    "class": "plastic",
+    "score": 0.781810462474823,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      304,
+      305
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 157,
+    "class": "metal",
+    "score": 0.6656342148780823,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      304
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 159,
+    "class": "plastic",
+    "score": 0.6711063385009766,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      308,
+      309
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 160,
+    "class": "plastic",
+    "score": 0.6943584680557251,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      312
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 161,
+    "class": "metal",
+    "score": 0.6358921527862549,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      312,
+      313,
+      314,
+      315
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 162,
+    "class": "plastic",
+    "score": 0.6250208616256714,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      312,
+      313,
+      314
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 163,
+    "class": "metal",
+    "score": 0.684623122215271,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      312,
+      313
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 164,
+    "class": "metal",
+    "score": 0.7450933456420898,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      316,
+      317,
+      318,
+      319
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 166,
+    "class": "plastic",
+    "score": 0.695056676864624,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      324,
+      325
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 168,
+    "class": "plastic",
+    "score": 0.7404015064239502,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      328,
+      329,
+      330,
+      331
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 169,
+    "class": "plastic",
+    "score": 0.7692375779151917,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      328,
+      329
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 172,
+    "class": "plastic",
+    "score": 0.6763932704925537,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      344,
+      345,
+      346,
+      347
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 173,
+    "class": "metal",
+    "score": 0.7481182813644409,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      344,
+      345
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 174,
+    "class": "plastic",
+    "score": 0.5883339643478394,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      348,
+      349,
+      350,
+      351,
+      352
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 175,
+    "class": "metal",
+    "score": 0.6844711303710938,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      352,
+      353,
+      354,
+      355
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 178,
+    "class": "metal",
+    "score": 0.5425942540168762,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      360,
+      361,
+      362
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 180,
+    "class": "metal",
+    "score": 0.6492013931274414,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      364,
+      365
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 181,
+    "class": "plastic",
+    "score": 0.640812873840332,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      368
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 184,
+    "class": "plastic",
+    "score": 0.6538018584251404,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      376,
+      377
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 185,
+    "class": "plastic",
+    "score": 0.7516494989395142,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      380,
+      381
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 186,
+    "class": "metal",
+    "score": 0.5147973895072937,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      380
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 187,
+    "class": "metal",
+    "score": 0.61195969581604,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      380,
+      381
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 188,
+    "class": "metal",
+    "score": 0.6543148159980774,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      384,
+      385
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 191,
+    "class": "plastic",
+    "score": 0.7401415705680847,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      396,
+      397
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 192,
+    "class": "metal",
+    "score": 0.6714144945144653,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      396
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 196,
+    "class": "plastic",
+    "score": 0.619043231010437,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      408
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 197,
+    "class": "plastic",
+    "score": 0.5924452543258667,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      412,
+      413
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 198,
+    "class": "plastic",
+    "score": 0.6994778513908386,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      416,
+      417
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 199,
+    "class": "metal",
+    "score": 0.5139721035957336,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      416,
+      417,
+      418,
+      419
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 200,
+    "class": "plastic",
+    "score": 0.7037270069122314,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      420,
+      421
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 202,
+    "class": "plastic",
+    "score": 0.7855921387672424,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      428,
+      429
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 204,
+    "class": "metal",
+    "score": 0.6835685968399048,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      432,
+      433
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 205,
+    "class": "plastic",
+    "score": 0.6162525415420532,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      432
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 209,
+    "class": "metal",
+    "score": 0.7032296657562256,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      444
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 211,
+    "class": "metal",
+    "score": 0.6405788660049438,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      444,
+      445,
+      446,
+      447
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 212,
+    "class": "plastic",
+    "score": 0.3842490315437317,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      448
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 213,
+    "class": "metal",
+    "score": 0.6806083917617798,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      452,
+      453,
+      454,
+      455,
+      456
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 214,
+    "class": "plastic",
+    "score": 0.6472808122634888,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      456
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 215,
+    "class": "plastic",
+    "score": 0.6493395566940308,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      460,
+      461,
+      462,
+      463,
+      464
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 216,
+    "class": "plastic",
+    "score": 0.6969873905181885,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      464,
+      465
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 217,
+    "class": "plastic",
+    "score": 0.756957471370697,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      468,
+      469
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 218,
+    "class": "plastic",
+    "score": 0.6336124539375305,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      472,
+      473,
+      474
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 220,
+    "class": "metal",
+    "score": 0.6434611678123474,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      480,
+      481,
+      482,
+      483,
+      484
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 221,
+    "class": "metal",
+    "score": 0.5443407297134399,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      480,
+      481
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 222,
+    "class": "metal",
+    "score": 0.7936444878578186,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      484,
+      485,
+      486,
+      487
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 225,
+    "class": "metal",
+    "score": 0.612757682800293,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      496,
+      497,
+      498,
+      499
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 226,
+    "class": "metal",
+    "score": 0.48606956005096436,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      496,
+      497
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 229,
+    "class": "metal",
+    "score": 0.4291151165962219,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      504,
+      505
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 230,
+    "class": "plastic",
+    "score": 0.6761176586151123,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      508
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 231,
+    "class": "plastic",
+    "score": 0.6437218189239502,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      512,
+      513,
+      514,
+      515
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 232,
+    "class": "plastic",
+    "score": 0.6472963094711304,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      512,
+      513,
+      514
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 233,
+    "class": "plastic",
+    "score": 0.7610577344894409,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      516,
+      517
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 235,
+    "class": "metal",
+    "score": 0.5860433578491211,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      520,
+      521,
+      522,
+      523
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 236,
+    "class": "plastic",
+    "score": 0.678420901298523,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      524
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 237,
+    "class": "plastic",
+    "score": 0.6825801730155945,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      528,
+      529
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 239,
+    "class": "plastic",
+    "score": 0.7731913924217224,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      536
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 242,
+    "class": "metal",
+    "score": 0.667169451713562,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      536
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 243,
+    "class": "metal",
+    "score": 0.7447789311408997,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      540,
+      541
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 246,
+    "class": "metal",
+    "score": 0.6361676454544067,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      548,
+      549
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 247,
+    "class": "plastic",
+    "score": 0.494911253452301,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      556,
+      557
+    ]
+  },
+  {
+    "video": "belt_03",
+    "track_id": 248,
+    "class": "plastic",
+    "score": 0.449867844581604,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      560,
+      561
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 1,
+    "class": "metal",
+    "score": 0.7008085250854492,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 3,
+    "class": "metal",
+    "score": 0.5624995231628418,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 4,
+    "class": "metal",
+    "score": 0.625807523727417,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      8
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 5,
+    "class": "plastic",
+    "score": 0.6092574596405029,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      8
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 7,
+    "class": "plastic",
+    "score": 0.598681628704071,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 8,
+    "class": "plastic",
+    "score": 0.6363660097122192,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      32,
+      33,
+      34
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 9,
+    "class": "plastic",
+    "score": 0.7095553874969482,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 10,
+    "class": "plastic",
+    "score": 0.6620534062385559,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      36,
+      37
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 12,
+    "class": "plastic",
+    "score": 0.6884896159172058,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "loose_box"
+    ],
+    "frames": [
+      40,
+      41
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 13,
+    "class": "metal",
+    "score": 0.6521157026290894,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      40,
+      41,
+      42
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 14,
+    "class": "metal",
+    "score": 0.6421836614608765,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      40,
+      41,
+      42
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 15,
+    "class": "metal",
+    "score": 0.6858322620391846,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 16,
+    "class": "plastic",
+    "score": 0.6133249998092651,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 17,
+    "class": "plastic",
+    "score": 0.6119500994682312,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 19,
+    "class": "plastic",
+    "score": 0.613060474395752,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      48,
+      49,
+      50
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 20,
+    "class": "plastic",
+    "score": 0.6133570671081543,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      48,
+      49,
+      50
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 21,
+    "class": "plastic",
+    "score": 0.498085618019104,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      48,
+      49
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 24,
+    "class": "plastic",
+    "score": 0.6091244220733643,
+    "num_frames": 4,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      52,
+      53,
+      54,
+      55
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 26,
+    "class": "plastic",
+    "score": 0.6546723246574402,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      56,
+      57
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 27,
+    "class": "metal",
+    "score": 0.6255688071250916,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      56,
+      57,
+      58
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 29,
+    "class": "plastic",
+    "score": 0.6364446878433228,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      60,
+      61,
+      62,
+      63
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 31,
+    "class": "plastic",
+    "score": 0.5650016069412231,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      64,
+      65,
+      66
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 32,
+    "class": "plastic",
+    "score": 0.5880242586135864,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      64,
+      65,
+      66
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 33,
+    "class": "plastic",
+    "score": 0.5851767063140869,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      64,
+      65
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 34,
+    "class": "plastic",
+    "score": 0.587753176689148,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      64,
+      65,
+      66,
+      67,
+      68
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 35,
+    "class": "plastic",
+    "score": 0.7194598913192749,
+    "num_frames": 6,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 39,
+    "class": "plastic",
+    "score": 0.5886719822883606,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      72,
+      73,
+      74,
+      75,
+      76
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 42,
+    "class": "plastic",
+    "score": 0.735094428062439,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      80,
+      81,
+      82,
+      83
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 44,
+    "class": "metal",
+    "score": 0.6767549514770508,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      84
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 46,
+    "class": "plastic",
+    "score": 0.5967830419540405,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      84,
+      85,
+      86
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 48,
+    "class": "plastic",
+    "score": 0.6767793297767639,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      88,
+      89,
+      90
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 51,
+    "class": "plastic",
+    "score": 0.5797476768493652,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      104,
+      105,
+      106
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 53,
+    "class": "plastic",
+    "score": 0.6618156433105469,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      108,
+      109,
+      110
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 54,
+    "class": "plastic",
+    "score": 0.5957998037338257,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      112,
+      113,
+      114,
+      115,
+      116
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 55,
+    "class": "metal",
+    "score": 0.6796858310699463,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "loose_box"
+    ],
+    "frames": [
+      116,
+      117
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 60,
+    "class": "plastic",
+    "score": 0.5863875150680542,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      136,
+      137,
+      138,
+      139
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 64,
+    "class": "plastic",
+    "score": 0.6220912933349609,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      148,
+      149
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 65,
+    "class": "plastic",
+    "score": 0.593948245048523,
+    "num_frames": 3,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      148,
+      149,
+      150
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 66,
+    "class": "plastic",
+    "score": 0.646903395652771,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      148,
+      149,
+      150,
+      151
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 67,
+    "class": "plastic",
+    "score": 0.5677996873855591,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      152,
+      153,
+      154
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 68,
+    "class": "plastic",
+    "score": 0.6096335053443909,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      152,
+      153,
+      154
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 70,
+    "class": "plastic",
+    "score": 0.6206446886062622,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      160,
+      161
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 73,
+    "class": "plastic",
+    "score": 0.6372016668319702,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      164,
+      165,
+      166,
+      167,
+      168
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 75,
+    "class": "metal",
+    "score": 0.7324962615966797,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      172,
+      173,
+      174,
+      175
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 78,
+    "class": "plastic",
+    "score": 0.6451902389526367,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      188,
+      189,
+      190,
+      191,
+      192
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 80,
+    "class": "metal",
+    "score": 0.6385452747344971,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      200,
+      201
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 82,
+    "class": "plastic",
+    "score": 0.5570564866065979,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      204,
+      205
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 83,
+    "class": "plastic",
+    "score": 0.6150773167610168,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      208,
+      209
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 86,
+    "class": "plastic",
+    "score": 0.5755811929702759,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      212,
+      213,
+      214
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 87,
+    "class": "plastic",
+    "score": 0.627403199672699,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      212,
+      213,
+      214
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 88,
+    "class": "plastic",
+    "score": 0.7618663311004639,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      216,
+      217
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 90,
+    "class": "plastic",
+    "score": 0.6309337615966797,
+    "num_frames": 5,
+    "reasons": [
+      "low_score",
+      "frame_gap"
+    ],
+    "frames": [
+      208,
+      220,
+      221,
+      222,
+      223
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 91,
+    "class": "plastic",
+    "score": 0.6219804286956787,
+    "num_frames": 6,
+    "reasons": [
+      "low_score",
+      "frame_gap",
+      "loose_box"
+    ],
+    "frames": [
+      208,
+      209,
+      220,
+      221,
+      222,
+      223
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 93,
+    "class": "plastic",
+    "score": 0.64256751537323,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      228,
+      229,
+      230,
+      231,
+      232
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 96,
+    "class": "metal",
+    "score": 0.7912626266479492,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      236,
+      237
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 98,
+    "class": "plastic",
+    "score": 0.6049075126647949,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      240,
+      241,
+      242,
+      243
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 99,
+    "class": "plastic",
+    "score": 0.6487455368041992,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      244,
+      245,
+      246,
+      247
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 100,
+    "class": "plastic",
+    "score": 0.60673987865448,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      244,
+      245,
+      246,
+      247
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 101,
+    "class": "plastic",
+    "score": 0.6477680802345276,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      244,
+      245,
+      246
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 102,
+    "class": "plastic",
+    "score": 0.6343679428100586,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      244,
+      245
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 103,
+    "class": "plastic",
+    "score": 0.7040966749191284,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      252,
+      253
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 104,
+    "class": "plastic",
+    "score": 0.6636767983436584,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      252,
+      253,
+      254
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 108,
+    "class": "plastic",
+    "score": 0.6147454977035522,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      256,
+      257,
+      258,
+      259
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 110,
+    "class": "plastic",
+    "score": 0.6809474229812622,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      260,
+      261
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 111,
+    "class": "plastic",
+    "score": 0.6653527021408081,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      264,
+      265,
+      266,
+      267,
+      268
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 114,
+    "class": "metal",
+    "score": 0.6554006338119507,
+    "num_frames": 3,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      268,
+      269,
+      270
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 117,
+    "class": "plastic",
+    "score": 0.670322597026825,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      284
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 118,
+    "class": "plastic",
+    "score": 0.6345459222793579,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      284,
+      285,
+      286
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 120,
+    "class": "plastic",
+    "score": 0.7536364793777466,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      288,
+      289,
+      290,
+      291,
+      292
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 121,
+    "class": "plastic",
+    "score": 0.6419212818145752,
+    "num_frames": 6,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      288,
+      289,
+      290,
+      291,
+      292,
+      293
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 124,
+    "class": "plastic",
+    "score": 0.6210074424743652,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      292,
+      293
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 127,
+    "class": "plastic",
+    "score": 0.6464743614196777,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      300,
+      301,
+      302,
+      303
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 128,
+    "class": "plastic",
+    "score": 0.7298307418823242,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      304,
+      305
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 129,
+    "class": "plastic",
+    "score": 0.6871954798698425,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      304,
+      305,
+      306,
+      307
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 131,
+    "class": "plastic",
+    "score": 0.6779129505157471,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      312,
+      313
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 132,
+    "class": "plastic",
+    "score": 0.6403089165687561,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      312,
+      313,
+      314,
+      315
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 133,
+    "class": "plastic",
+    "score": 0.6657091379165649,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      312,
+      313
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 134,
+    "class": "plastic",
+    "score": 0.7055495977401733,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      316,
+      317
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 135,
+    "class": "plastic",
+    "score": 0.7557419538497925,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      320,
+      321
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 136,
+    "class": "metal",
+    "score": 0.6215336322784424,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      320,
+      321,
+      322,
+      323
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 137,
+    "class": "plastic",
+    "score": 0.6885102987289429,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      324
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 138,
+    "class": "plastic",
+    "score": 0.603761613368988,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      328,
+      329,
+      330
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 139,
+    "class": "plastic",
+    "score": 0.5955404043197632,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      328,
+      329,
+      330
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 140,
+    "class": "plastic",
+    "score": 0.6459896564483643,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      332,
+      333,
+      334,
+      335
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 141,
+    "class": "plastic",
+    "score": 0.6547627449035645,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      340,
+      341
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 144,
+    "class": "plastic",
+    "score": 0.633746862411499,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      344,
+      345,
+      346
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 145,
+    "class": "metal",
+    "score": 0.6498931646347046,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      344,
+      345,
+      346,
+      347
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 150,
+    "class": "metal",
+    "score": 0.6605284214019775,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      360,
+      361,
+      362,
+      363,
+      364
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 151,
+    "class": "metal",
+    "score": 0.6622992157936096,
+    "num_frames": 4,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      368,
+      369,
+      370,
+      371
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 154,
+    "class": "plastic",
+    "score": 0.6879096627235413,
+    "num_frames": 1,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      376
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 155,
+    "class": "plastic",
+    "score": 0.6496577858924866,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      380,
+      381,
+      382,
+      383,
+      384
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 156,
+    "class": "metal",
+    "score": 0.6917418241500854,
+    "num_frames": 5,
+    "reasons": [
+      "loose_box"
+    ],
+    "frames": [
+      380,
+      381,
+      382,
+      383,
+      384
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 157,
+    "class": "metal",
+    "score": 0.6288725733757019,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      380,
+      381
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 158,
+    "class": "plastic",
+    "score": 0.7023409008979797,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      384,
+      385
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 160,
+    "class": "plastic",
+    "score": 0.6142485737800598,
+    "num_frames": 6,
+    "reasons": [
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      384,
+      385,
+      386,
+      387,
+      388,
+      389
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 162,
+    "class": "plastic",
+    "score": 0.5835579633712769,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      392,
+      393,
+      394,
+      395
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 165,
+    "class": "plastic",
+    "score": 0.7086846828460693,
+    "num_frames": 2,
+    "reasons": [
+      "short_track"
+    ],
+    "frames": [
+      412,
+      413
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 166,
+    "class": "plastic",
+    "score": 0.6229424476623535,
+    "num_frames": 4,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      416,
+      417,
+      418,
+      419
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 168,
+    "class": "plastic",
+    "score": 0.638932466506958,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      424,
+      425,
+      426,
+      427,
+      428
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 170,
+    "class": "metal",
+    "score": 0.6038832664489746,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score",
+      "loose_box"
+    ],
+    "frames": [
+      436,
+      437
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 172,
+    "class": "metal",
+    "score": 0.37362655997276306,
+    "num_frames": 2,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      436,
+      437
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 173,
+    "class": "metal",
+    "score": 0.4682614803314209,
+    "num_frames": 1,
+    "reasons": [
+      "short_track",
+      "low_score"
+    ],
+    "frames": [
+      440
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 174,
+    "class": "metal",
+    "score": 0.6211293935775757,
+    "num_frames": 5,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      440,
+      441,
+      442,
+      443,
+      444
+    ]
+  },
+  {
+    "video": "belt_04",
+    "track_id": 175,
+    "class": "plastic",
+    "score": 0.5652286410331726,
+    "num_frames": 3,
+    "reasons": [
+      "low_score"
+    ],
+    "frames": [
+      444,
+      445,
+      446
+    ]
+  }
+]
