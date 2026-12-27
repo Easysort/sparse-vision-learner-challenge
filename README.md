@@ -16,10 +16,9 @@ This repo uses a DINOv2 gallery, SAM2 automatic segmentation, and hard-threshold
 │   ├── examples/               # 100 metal + 100 plastic examples
 │   ├── val.mp4
 │   └── val_annotations.json
-├── gallery/                    # DINOv2 gallery and threshold report
 ├── candidates_final_1.0/       # First hard-threshold candidate set, from Google Drive
 ├── candidates_final_2.0/       # Retuned thresholds on top of 1.0, from Google Drive
-├── outputs/                    # CVAT XML, preview frames, review lists
+├── anotation_outputs/                    # CVAT XML, preview frames, review lists
 ├── datasets/                   # YOLO train set, downloaded from Google Drive
 │   ├── belt_01/ .. belt_04/    # YOLO data exported after manual CVAT correction
 │   ├── val.mp4                 # Validation video
