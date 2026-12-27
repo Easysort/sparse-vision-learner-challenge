@@ -11,29 +11,27 @@ This repo uses a DINOv2 gallery, SAM2 automatic segmentation, and hard-threshold
 ├── generate_candidates.py      # SAM2 auto-segmentation + DINOv2 classification + hard-threshold filter
 ├── track_candidates.py         # Link kept candidates into SAM2 video tracks
 ├── export_cvat.py              # Export CVAT for video 1.1 XML
-├── original_data/              # Source data
+├── data/                       # Official challenge source data
 │   ├── unlabeled/              # belt_01.mp4 .. belt_04.mp4
-│   └── examples/               # 100 metal + 100 plastic examples
+│   ├── examples/               # 100 metal + 100 plastic examples
+│   ├── val.mp4
+│   └── val_annotations.json
 ├── gallery/                    # DINOv2 gallery and threshold report
 ├── candidates_final_1.0/       # First hard-threshold candidate set
 ├── candidates_final_2.0/       # Retuned thresholds on top of 1.0
 ├── outputs/                    # CVAT XML, preview frames, review lists
-├── datasets/                   # YOLO train set + val/test set
+├── datasets/                   # YOLO train set, downloaded from Google Drive
 │   ├── belt_01/ .. belt_04/    # YOLO data exported after manual CVAT correction
 │   ├── val.mp4                 # Validation video
 │   └── val_annotations.json    # Sparse validation labels
 └── models/                     # YOLO pretrained weights
 ```
 
-The source data currently lives in `original_data/`. Before rerunning the pipeline, link `original_data` to `data`, or pass the matching paths:
+`data/` is included in this repository. `datasets/` is not stored in git. Download it from Google Drive and extract it into the repo root:
 
-```bash
-ln -s original_data data
-# or
-python build_dinov2_gallery.py --annotations original_data/examples/annotations.json
+```text
+GOOGLE_DRIVE_URL
 ```
-
-`generate_candidates.py` hardcodes the video path as `data/unlabeled/<video>.mp4`, so `data/unlabeled/` must exist before rerunning segmentation.
 
 ## What `candidates_final` means
 
@@ -100,7 +98,13 @@ Tracking, CVAT export, and manual correction used the 2.0 candidates.
 
 ## What `datasets` contains
 
-`datasets/` stores the YOLO training data and the validation/test data.
+`datasets/` stores the YOLO training data and the validation/test data. This folder is not uploaded to git. Download it from Google Drive:
+
+```text
+GOOGLE_DRIVE_URL
+```
+
+After download, extract the files so the repo contains `datasets/belt_01` .. `datasets/belt_04`.
 
 The training data is split by video. Each split is YOLO format exported after manual CVAT correction:
 
@@ -132,7 +136,7 @@ Under the challenge rules, the validation set is for evaluation only and must no
 
 ## How the YOLO dataset was built
 
-Source videos are in `original_data/unlabeled/`. The 200 examples are in `original_data/examples/`.
+Source videos are in `data/unlabeled/`. The 200 examples are in `data/examples/`.
 
 1. `python build_dinov2_gallery.py`  
    Generate a mask for each of the 200 examples, extract DINOv2 features, and write `gallery/dinov2_giant.npz`.

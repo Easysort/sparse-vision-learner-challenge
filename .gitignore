@@ -15,7 +15,6 @@ weights/
 models/
 
 # Source data and generated artifacts
-data/
 original_data/
 datasets/
 candidates_final_1.0/
