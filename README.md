@@ -17,8 +17,8 @@ This repo uses a DINOv2 gallery, SAM2 automatic segmentation, and hard-threshold
 │   ├── val.mp4
 │   └── val_annotations.json
 ├── gallery/                    # DINOv2 gallery and threshold report
-├── candidates_final_1.0/       # First hard-threshold candidate set
-├── candidates_final_2.0/       # Retuned thresholds on top of 1.0
+├── candidates_final_1.0/       # First hard-threshold candidate set, from Google Drive
+├── candidates_final_2.0/       # Retuned thresholds on top of 1.0, from Google Drive
 ├── outputs/                    # CVAT XML, preview frames, review lists
 ├── datasets/                   # YOLO train set, downloaded from Google Drive
 │   ├── belt_01/ .. belt_04/    # YOLO data exported after manual CVAT correction
@@ -27,11 +27,8 @@ This repo uses a DINOv2 gallery, SAM2 automatic segmentation, and hard-threshold
 └── models/                     # YOLO pretrained weights
 ```
 
-`data/` is included in this repository. `datasets/` is not stored in git. Download it from Google Drive and extract it into the repo root:
+`data/` is included in this repository. `datasets/`, `candidates_final_1.0/`, and `candidates_final_2.0/` are not stored in git. Download them from Google Drive and extract them into the repo root:
 
-```text
-GOOGLE_DRIVE_URL
-```
 
 ## What `candidates_final` means
 
@@ -39,6 +36,8 @@ There is no standalone `candidates_final/` directory. The results are stored in:
 
 - `candidates_final_1.0/`
 - `candidates_final_2.0/`
+
+After download, extract them into the repo root so both `candidates_final_1.0/` and `candidates_final_2.0/` exist.
 
 Both are outputs of `generate_candidates.py`. The pipeline is:
 
@@ -98,10 +97,10 @@ Tracking, CVAT export, and manual correction used the 2.0 candidates.
 
 ## What `datasets` contains
 
-`datasets/` stores the YOLO training data and the validation/test data. This folder is not uploaded to git. Download it from Google Drive:
+`datasets/` stores the YOLO training data and the validation/test data. This folder is not uploaded to git. Download it from the same Google Drive link as `candidates_final_1.0/` and `candidates_final_2.0/`:
 
 ```text
-GOOGLE_DRIVE_URL
+https://drive.google.com/file/d/1P_DuY61WEANyK4IFfSxhSAx2RdwYzwBD/view?usp=sharing, https://drive.google.com/file/d/1TR8QwmEYrEP1wsie-oNfJFVYtdqUFL7L/view?usp=sharing https://drive.google.com/file/d/1dDEwCVljCtjIW78JXdkUmUqqLoul4FWZ/view?usp=sharing https://drive.google.com/file/d/1g1UJYWhs51Qd6o2X_h-6jlWW6qT9KYnb/view?usp=sharing https://drive.google.com/file/d/1uogW0JiU56caeSomauDPb76_pspb6x1t/view?usp=sharing https://drive.google.com/file/d/1wUPzTbKWyX_gckCDhxGE0qmZGMrRVax2/view?usp=sharing
 ```
 
 After download, extract the files so the repo contains `datasets/belt_01` .. `datasets/belt_04`.
