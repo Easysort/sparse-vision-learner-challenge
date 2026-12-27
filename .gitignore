@@ -2,10 +2,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+.vscode/
 predictions_*.json
 runs/
 weights/
-*.pt
-*.pth
-*.onnx
-*.engine
+
