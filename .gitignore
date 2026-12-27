@@ -7,3 +7,22 @@ predictions_*.json
 runs/
 weights/
 
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+models/
+
+# Source data and generated artifacts
+data/
+original_data/
+datasets/
+candidates_final_1.0/
+candidates_final_2.0/
+candidates/
+candidates_preview/
+frames/
+tracks/
+outputs/
+gallery/
