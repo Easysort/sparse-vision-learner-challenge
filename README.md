@@ -20,13 +20,19 @@ This repo uses a DINOv2 gallery, SAM2 automatic segmentation, and hard-threshold
 ├── candidates_final_2.0/       # Retuned thresholds on top of 1.0, from Google Drive
 ├── anotation_outputs/                    # CVAT XML, preview frames, review lists
 ├── datasets/                   # YOLO train set, downloaded from Google Drive
-│   ├── belt_01/ .. belt_04/    # YOLO data exported after manual CVAT correction
+│   ├── bbox/                   # YOLO bbox labels: belt_01 .. belt_04
+│   ├── polygons/               # YOLO polygon labels: belt_01 .. belt_04
 │   ├── val.mp4                 # Validation video
 │   └── val_annotations.json    # Sparse validation labels
 └── models/                     # YOLO pretrained weights
 ```
 
-`data/` is included in this repository. `datasets/`, `candidates_final_1.0/`, and `candidates_final_2.0/` are not stored in git. Download them from Google Drive and extract them into the repo root:
+`data/` is included in this repository. `datasets/`, `candidates_final_1.0/`, and `candidates_final_2.0/` are not stored in git. The two dataset folders are on Google Drive:
+
+- Bbox: https://drive.google.com/drive/folders/1r4ie_ww2LplpnjH-IPs-EkZ5B9InRO0F?usp=drive_link
+- polygons: https://drive.google.com/drive/folders/1wMqVdpZxW2rGBFRC_1C3jexPZ9R921K4?usp=drive_link
+
+Extract them so the repo contains `datasets/bbox/` and `datasets/polygons/`.
 
 
 ## What `candidates_final` means
@@ -96,34 +102,37 @@ Tracking, CVAT export, and manual correction used the 2.0 candidates.
 
 ## What `datasets` contains
 
-`datasets/` stores the YOLO training data and the validation/test data. This folder is not uploaded to git. Download it from the same Google Drive link as `candidates_final_1.0/` and `candidates_final_2.0/`:
+`datasets/` stores the YOLO training data and the validation/test data. This folder is not uploaded to git. There are two Google Drive folders:
 
-```text
-https://drive.google.com/file/d/1P_DuY61WEANyK4IFfSxhSAx2RdwYzwBD/view?usp=sharing, https://drive.google.com/file/d/1TR8QwmEYrEP1wsie-oNfJFVYtdqUFL7L/view?usp=sharing https://drive.google.com/file/d/1dDEwCVljCtjIW78JXdkUmUqqLoul4FWZ/view?usp=sharing https://drive.google.com/file/d/1g1UJYWhs51Qd6o2X_h-6jlWW6qT9KYnb/view?usp=sharing https://drive.google.com/file/d/1uogW0JiU56caeSomauDPb76_pspb6x1t/view?usp=sharing https://drive.google.com/file/d/1wUPzTbKWyX_gckCDhxGE0qmZGMrRVax2/view?usp=sharing
-```
+- **Bbox**: https://drive.google.com/drive/folders/1r4ie_ww2LplpnjH-IPs-EkZ5B9InRO0F?usp=drive_link  
+  YOLO detection labels. Each object is a box: `class cx cy w h`.
+- **polygons**: https://drive.google.com/drive/folders/1wMqVdpZxW2rGBFRC_1C3jexPZ9R921K4?usp=drive_link  
+  YOLO segmentation labels. Each object is a polygon: `class x1 y1 x2 y2 ... xn yn`.
 
-After download, extract the files so the repo contains `datasets/belt_01` .. `datasets/belt_04`.
+After download, extract them so the repo contains `datasets/bbox/` and `datasets/polygons/`. Both folders use the same images. The polygon labels were produced from the bbox labels by prompting SAM2 with each box and tracing the mask.
 
 The training data is split by video. Each split is YOLO format exported after manual CVAT correction:
 
 ```text
-datasets/belt_01/
+datasets/bbox/belt_01/          # same layout under datasets/polygons/belt_01/
 ├── data.yaml
 ├── train.txt
 ├── images/train/frame_XXXXXX.png
 └── labels/train/frame_XXXXXX.txt
 ```
 
-In `data.yaml`, the classes are `0: metal` and `1: plastic`. `train.txt` lists the training image paths. Label files use YOLO boxes: `class cx cy w h`, with normalized coordinates. Frames with no objects may have no matching `.txt`.
+In `data.yaml`, the classes are `0: metal` and `1: plastic`. `train.txt` lists the training image paths. Coordinates are normalized to 0–1. Frames with no objects may have no matching `.txt`.
 
 Current size:
 
-| Directory | Images | Labeled frames | Boxes (metal / plastic) |
+| Directory | Images | Labeled frames | Objects (metal / plastic) |
 |---|---:|---:|---|
-| `datasets/belt_01` | 732 | 592 | 4827 (732 / 4095) |
-| `datasets/belt_02` | 571 | 502 | 2041 (235 / 1806) |
-| `datasets/belt_03` | 572 | 468 | 996 (422 / 574) |
-| `datasets/belt_04` | 451 | 343 | 678 (165 / 513) |
+| `belt_01` | 732 | 592 | 4827 (732 / 4095) |
+| `belt_02` | 571 | 502 | 2041 (235 / 1806) |
+| `belt_03` | 572 | 468 | 996 (422 / 574) |
+| `belt_04` | 451 | 343 | 678 (165 / 513) |
+
+These counts are the same for `datasets/bbox/` and `datasets/polygons/`.
 
 Validation/test set:
 
@@ -148,7 +157,7 @@ Source videos are in `data/unlabeled/`. The 200 examples are in `data/examples/`
 4. `python export_cvat.py --tracks-dir tracks --out-dir outputs`  
    Export `outputs/cvat/belt_01.xml` .. `belt_04.xml`.
 
-5. Import into CVAT, correct the labels by hand, then export YOLO format to `datasets/belt_01` .. `datasets/belt_04`. Keep using `datasets/val.mp4` and `datasets/val_annotations.json` for validation.
+5. Import into CVAT, correct the labels by hand, then export YOLO bbox format to `datasets/bbox/belt_01` .. `datasets/bbox/belt_04`. The polygon set in `datasets/polygons/` is the SAM2 conversion of those boxes. Keep using `datasets/val.mp4` and `datasets/val_annotations.json` for validation.
 
 ## Environment
 
@@ -271,6 +280,6 @@ The XML is CVAT for video 1.1: one `<track>` per object, `label` is `metal` or `
 3. Choose format `CVAT 1.1`
 4. Upload a file such as `outputs/cvat/belt_01.xml`
 
-Upload overwrites existing annotations on that task, so back them up first. After manual correction, export YOLO format to `datasets/`.
+Upload overwrites existing annotations on that task, so back them up first. After manual correction, export YOLO bbox format to `datasets/bbox/`.
 
 
