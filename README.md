@@ -11,6 +11,8 @@ This repo uses a DINOv2 gallery, SAM2 automatic segmentation, and hard-threshold
 ├── generate_candidates.py      # SAM2 auto-segmentation + DINOv2 classification + hard-threshold filter
 ├── track_candidates.py         # Link kept candidates into SAM2 video tracks
 ├── export_cvat.py              # Export CVAT for video 1.1 XML
+├── train_bbox.py               # Train a YOLO detector on datasets/bbox
+├── train_seg.py                # Train a YOLO segmenter on datasets/polygons
 ├── data/                       # Official challenge source data
 │   ├── unlabeled/              # belt_01.mp4 .. belt_04.mp4
 │   ├── examples/               # 100 metal + 100 plastic examples
@@ -206,7 +208,21 @@ ls -lh models/dinov2-giant/model.safetensors
 
 The default SAM2 config name is `configs/sam2.1/sam2.1_hiera_l.yaml`. It comes from the installed `sam2` package and does not need a separate download.
 
-`models/` already contains YOLO pretrained weights: `yolo11n.pt`, `yolo11s.pt`, `yolo26n.pt`, `yolo26s.pt`. SAM2 and DINOv2 weights still need to be downloaded into the paths above.
+`models/` already contains YOLO pretrained weights: `yolo11n.pt`, `yolo11s.pt`, `yolo26n.pt`, `yolo26s.pt`, `yolo26n-seg.pt`, and `yolo26s-seg.pt`. SAM2 and DINOv2 weights still need to be downloaded into the paths above.
+
+## Train
+
+Install `ultralytics`, then choose a weight from `models/` with `--model`.
+
+```bash
+python train_bbox.py --list-models
+python train_bbox.py --model yolo26n --epochs 100 --imgsz 1280 --batch 8 --device 0
+
+python train_seg.py --list-models
+python train_seg.py --model yolo26n-seg --epochs 100 --imgsz 1280 --batch 4 --device 0
+```
+
+`train_bbox.py` reads `datasets/bbox/`. `train_seg.py` reads `datasets/polygons/`. Both scripts hold out 10% of the labeled belt frames for validation and never use `datasets/val.mp4`.
 
 ## Rerun the pre-annotation pipeline
 Run these commands from the repo root. On a multi-GPU machine, set `CUDA_VISIBLE_DEVICES=0` to pick a GPU. First make sure `data/unlabeled` and `data/examples` can see the source data.

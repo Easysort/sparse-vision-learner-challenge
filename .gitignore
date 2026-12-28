@@ -5,6 +5,7 @@ __pycache__/
 .vscode/
 predictions_*.json
 runs/
+logs/
 weights/
 
 # Model weights
