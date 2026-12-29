@@ -21,8 +21,9 @@ import shutil
 from pathlib import Path
 
 
-# 仓库根目录，以及默认数据 / 权重路径
-ROOT = Path(__file__).resolve().parent
+# 脚本可能在仓库根目录，也可能在 training/ 子目录
+_HERE = Path(__file__).resolve().parent
+ROOT = _HERE.parent if _HERE.name == "training" else _HERE
 DEFAULT_DATA = ROOT / "datasets" / "bbox"
 DEFAULT_MODELS = ROOT / "models"
 # 四条皮带各自是独立的 YOLO 子集，训练前会合并成一份
@@ -51,6 +52,17 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--patience", type=int, default=30)
     # 训练时随机旋转角度范围，单位是度；10 表示 -10° 到 +10°
     ap.add_argument("--degrees", type=float, default=10.0, help="Random rotation range in degrees.")
+    ap.add_argument("--translate", type=float, default=0.1, help="Random translation fraction.")
+    ap.add_argument("--scale", type=float, default=0.5, help="Random scale gain.")
+    ap.add_argument("--shear", type=float, default=0.0, help="Random shear range in degrees.")
+    ap.add_argument("--hsv-h", type=float, default=0.015, help="HSV hue augmentation.")
+    ap.add_argument("--hsv-s", type=float, default=0.7, help="HSV saturation augmentation.")
+    ap.add_argument("--hsv-v", type=float, default=0.4, help="HSV value augmentation.")
+    ap.add_argument("--fliplr", type=float, default=0.5, help="Horizontal flip probability.")
+    ap.add_argument("--flipud", type=float, default=0.0, help="Vertical flip probability.")
+    ap.add_argument("--mosaic", type=float, default=1.0, help="Mosaic augmentation probability.")
+    ap.add_argument("--close-mosaic", type=int, default=10, help="Disable mosaic in the last N epochs.")
+    ap.add_argument("--mixup", type=float, default=0.0, help="MixUp augmentation probability.")
     # 只整理 YOLO 数据集，不启动训练
     ap.add_argument("--prepare-only", action="store_true", help="Build the YOLO dataset and exit without training.")
     ap.add_argument("--list-models", action="store_true")
@@ -356,6 +368,17 @@ def main() -> None:
         name=args.name,
         patience=args.patience,
         degrees=args.degrees,  # 旋转增强，默认 ±10°
+        translate=args.translate,
+        scale=args.scale,
+        shear=args.shear,
+        hsv_h=args.hsv_h,
+        hsv_s=args.hsv_s,
+        hsv_v=args.hsv_v,
+        fliplr=args.fliplr,
+        flipud=args.flipud,
+        mosaic=args.mosaic,
+        close_mosaic=args.close_mosaic,
+        mixup=args.mixup,
         seed=args.seed,
         exist_ok=True,
         plots=True,  # 生成 results 曲线、混淆矩阵、PR/F1 曲线等
