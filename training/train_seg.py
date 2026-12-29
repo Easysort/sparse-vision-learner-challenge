@@ -4,13 +4,14 @@
 流程：
 1. 读取 datasets/polygons 下四条皮带的训练图片和多边形标签。
 2. 按 val_ratio 从训练帧里划出内部验证集（绝不使用官方 val.mp4）。
-3. 把图片链接/复制到 runs/data/seg，并写出 YOLO 所需的 data.yaml。
+3. 把图片链接/复制到 runs/data/seg/<name>，并写出 YOLO 所需的 data.yaml。
 4. 调用 Ultralytics YOLO 开始分割训练。
 5. 把 loss / 指标曲线和其他训练图复制到 logs/seg/<name>/。
 
 示例：
     python train_seg.py --list-models
     python train_seg.py --model yolo26n-seg --epochs 100 --imgsz 1280 --batch 4 --device 0 --degrees 10
+    python train_seg.py --model yolo26s-seg --epochs 400 --imgsz 1280 --batch -1 --patience 50 --degrees 15 --copy-paste 0.3
 """
 from __future__ import annotations
 
@@ -21,8 +22,9 @@ import shutil
 from pathlib import Path
 
 
-# 仓库根目录，以及默认数据 / 权重路径
-ROOT = Path(__file__).resolve().parent
+# 脚本可能在仓库根目录，也可能在 training/ 子目录
+_HERE = Path(__file__).resolve().parent
+ROOT = _HERE.parent if _HERE.name == "training" else _HERE
 DEFAULT_DATA = ROOT / "datasets" / "polygons"
 DEFAULT_MODELS = ROOT / "models"
 # 四条皮带各自是独立的 YOLO 子集，训练前会合并成一份
@@ -50,6 +52,18 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--patience", type=int, default=30)
     # 训练时随机旋转角度范围，单位是度；10 表示 -10° 到 +10°
     ap.add_argument("--degrees", type=float, default=10.0, help="Random rotation range in degrees.")
+    ap.add_argument("--translate", type=float, default=0.1, help="Random translation fraction.")
+    ap.add_argument("--scale", type=float, default=0.5, help="Random scale gain.")
+    ap.add_argument("--shear", type=float, default=0.0, help="Random shear range in degrees.")
+    ap.add_argument("--hsv-h", type=float, default=0.015, help="HSV hue augmentation.")
+    ap.add_argument("--hsv-s", type=float, default=0.7, help="HSV saturation augmentation.")
+    ap.add_argument("--hsv-v", type=float, default=0.4, help="HSV value augmentation.")
+    ap.add_argument("--fliplr", type=float, default=0.5, help="Horizontal flip probability.")
+    ap.add_argument("--flipud", type=float, default=0.0, help="Vertical flip probability.")
+    ap.add_argument("--mosaic", type=float, default=1.0, help="Mosaic augmentation probability.")
+    ap.add_argument("--close-mosaic", type=int, default=10, help="Disable mosaic in the last N epochs.")
+    ap.add_argument("--mixup", type=float, default=0.0, help="MixUp augmentation probability.")
+    ap.add_argument("--copy-paste", type=float, default=0.0, help="Copy-paste augmentation probability for segmentation.")
     # 只整理 YOLO 数据集，不启动训练
     ap.add_argument("--prepare-only", action="store_true", help="Build the YOLO dataset and exit without training.")
     ap.add_argument("--list-models", action="store_true")
@@ -285,10 +299,12 @@ def main() -> None:
     # 分割脚本只接受 *-seg 权重
     if not model_path.stem.endswith("-seg"):
         raise SystemExit(f"{model_path.name} is not a segmentation weight. Use train_bbox.py, or pass a *-seg.pt model.")
+    # 每个实验用独立数据目录，避免多个分割进程同时重建时互相删掉图片链接
+    data_out = ROOT / "runs" / "data" / "seg" / args.name
     if args.prepare_only:
         prepare_dataset(
             args.data_root,
-            ROOT / "runs" / "data" / "seg",
+            data_out,
             args.val_ratio,
             args.seed,
         )
@@ -296,7 +312,7 @@ def main() -> None:
 
     data_yaml = prepare_dataset(
         args.data_root,
-        ROOT / "runs" / "data" / "seg",
+        data_out,
         args.val_ratio,
         args.seed,
     )
@@ -319,6 +335,18 @@ def main() -> None:
         name=args.name,
         patience=args.patience,
         degrees=args.degrees,  # 旋转增强，默认 ±10°
+        translate=args.translate,
+        scale=args.scale,
+        shear=args.shear,
+        hsv_h=args.hsv_h,
+        hsv_s=args.hsv_s,
+        hsv_v=args.hsv_v,
+        fliplr=args.fliplr,
+        flipud=args.flipud,
+        mosaic=args.mosaic,
+        close_mosaic=args.close_mosaic,
+        mixup=args.mixup,
+        copy_paste=args.copy_paste,
         seed=args.seed,
         exist_ok=True,
         plots=True,  # 生成 results 曲线、混淆矩阵、PR/F1/Mask 曲线等
