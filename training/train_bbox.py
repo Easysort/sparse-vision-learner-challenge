@@ -320,10 +320,12 @@ def main() -> None:
     # 检测脚本拒绝分割权重，避免任务类型对不上
     if model_path.stem.endswith("-seg"):
         raise SystemExit(f"{model_path.name} is a segmentation weight. Use train_seg.py for that model.")
+    # 每个实验用独立数据目录，避免多个检测进程同时重建时互相删掉图片链接
+    data_out = ROOT / "runs" / "data" / "bbox" / args.name
     if args.prepare_only:
         prepare_dataset(
             args.data_root,
-            ROOT / "runs" / "data" / "bbox",
+            data_out,
             args.val_ratio,
             args.seed,
         )
@@ -331,7 +333,7 @@ def main() -> None:
 
     data_yaml = prepare_dataset(
         args.data_root,
-        ROOT / "runs" / "data" / "bbox",
+        data_out,
         args.val_ratio,
         args.seed,
     )
