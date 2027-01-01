@@ -31,7 +31,7 @@ BELTS = ("belt_01", "belt_02", "belt_03", "belt_04")
 NAMES = {0: "metal", 1: "plastic"}
 
 
-def parse_args() -> argparse.Namespace:
+def parse_args(*, filtered=False) -> argparse.Namespace:
     """解析命令行参数。"""
     ap = argparse.ArgumentParser(description="Train a YOLO bbox model on datasets/bbox.")
     ap.add_argument("--model", default="yolo26n", help="Weight name or path. Names are resolved under models/.")
@@ -66,6 +66,10 @@ def parse_args() -> argparse.Namespace:
     # 只整理 YOLO 数据集，不启动训练
     ap.add_argument("--prepare-only", action="store_true", help="Build the YOLO dataset and exit without training.")
     ap.add_argument("--list-models", action="store_true")
+    if filtered:
+        ap.add_argument("--prepared-root", type=Path, default=ROOT / "runs/data/bbox")
+        ap.set_defaults(epochs=400, patience=50, degrees=15, scale=0.4, shear=2.0,
+                        hsv_s=0.5, mosaic=0.5, close_mosaic=20)
     return ap.parse_args()
 
 
@@ -257,7 +261,8 @@ def attach_log_callbacks(model, logs_dir: Path) -> None:
     model.add_callback("on_train_end", on_train_end)
 
 
-def prepare_dataset(data_root: Path, out_root: Path, val_ratio: float, seed: int) -> Path:
+def prepare_dataset(data_root: Path, out_root: Path, val_ratio: float, seed: int,
+                    *, write_image=link_or_copy) -> Path:
     """把四条皮带合并成 Ultralytics 可直接训练的 YOLO 数据集。
 
     输出目录结构：
@@ -285,7 +290,7 @@ def prepare_dataset(data_root: Path, out_root: Path, val_ratio: float, seed: int
         stem = f"{belt}_{image.stem}"
         image_dst = out_root / "images" / split / f"{stem}{image.suffix}"
         label_dst = out_root / "labels" / split / f"{stem}.txt"
-        link_or_copy(image, image_dst)
+        write_image(image, image_dst)
         label_src = data_root / belt / "labels" / "train" / f"{image.stem}.txt"
         text, converted = convert_label(label_src)
         write_text_atomic(label_dst, text)
